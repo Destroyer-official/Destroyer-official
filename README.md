@@ -22,14 +22,16 @@ I'm **Shantanu**, a systems and security engineer based in **India**. I build lo
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Destroyer-official/Cortex-Workstation">Cortex-Workstation</a></h4>
-      <a href="https://github.com/Destroyer-official/Cortex-Workstation/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Destroyer-official/Cortex-Workstation/ci.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" />
       <img src="https://img.shields.io/github/license/Destroyer-official/Cortex-Workstation?style=flat-square" alt="License" />
       <br><br>
       Windows 10/11 systems diagnostics, disk forensics, USN journal analysis, and file management workstation built with <b>Python</b> and <b>PySide6</b>.
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Destroyer-official/Destroyer-ST2027">Destroyer-ST2027</a></h4>
-      <a href="https://github.com/Destroyer-official/Destroyer-ST2027/actions/workflows/defense_ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Destroyer-official/Destroyer-ST2027/defense_ci.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
       <img src="https://img.shields.io/github/license/Destroyer-official/Destroyer-ST2027?style=flat-square" alt="License" />
       <br><br>
       Post-quantum encrypted communications engine implementing CNSA 2.0 / FIPS 203, 204, and 205 primitives in <b>Python</b> and <b>Rust</b> with Kani proofs.
@@ -38,14 +40,16 @@ I'm **Shantanu**, a systems and security engineer based in **India**. I build lo
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Destroyer-official/NexusExplorer">NexusExplorer</a></h4>
-      <a href="https://github.com/Destroyer-official/NexusExplorer/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Destroyer-official/NexusExplorer/ci.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/Tauri_v2-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri v2" />
       <img src="https://img.shields.io/github/license/Destroyer-official/NexusExplorer?style=flat-square" alt="License" />
       <br><br>
       High-performance Windows 11 file manager and workstation powered by <b>Rust</b>, <b>Tauri v2</b>, ReFS Copy-on-Write, IoRing, FastCDC, and BLAKE3 Merkle trees.
     </td>
-  <td width="50%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/Destroyer-official/race-proof">race-proof</a></h4>
-      <a href="https://github.com/Destroyer-official/race-proof/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Destroyer-official/race-proof/ci.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
       <img src="https://img.shields.io/github/license/Destroyer-official/race-proof?style=flat-square" alt="License" />
       <br><br>
       Deterministic concurrency verification and formal state-space analysis engine for HTTP APIs using <b>Python</b>, <b>Rust</b>, and <b>TLA+</b>.
@@ -54,14 +58,16 @@ I'm **Shantanu**, a systems and security engineer based in **India**. I build lo
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Destroyer-official/nano-android">nano-android</a></h4>
-      <a href="https://github.com/Destroyer-official/nano-android/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Destroyer-official/nano-android/ci.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
-      <img src="https://img.shields.io/github/license/Destroyer-official/nano-android?style=flat-square" alt="License" />
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
       <br><br>
       Zero-emulator Android APK execution runtime, pure-Java micro-SDK framework, <b>Go</b> MCP server, and live Studio inspector.
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Destroyer-official/AEGIS">AEGIS</a></h4>
-      <a href="https://github.com/Destroyer-official/AEGIS/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Destroyer-official/AEGIS/ci.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       <img src="https://img.shields.io/github/license/Destroyer-official/AEGIS?style=flat-square" alt="License" />
       <br><br>
       Intelligence-driven internet scanner featuring a custom <b>Rust</b> packet engine, asset explorer, and <b>TypeScript</b> RESTful scan orchestration.
@@ -96,7 +102,5 @@ I'm **Shantanu**, a systems and security engineer based in **India**. I build lo
 ---
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Destroyer-official&bg_color=0d1117&color=00ff00&line=00ff00&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
-  <br><br>
   <a href="mailto:destroyerofficialsmain@gmail.com"><img src="https://img.shields.io/badge/Email-destroyerofficialsmain%40gmail.com-00FF00?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0d1117" alt="Email" /></a>
 </div>
