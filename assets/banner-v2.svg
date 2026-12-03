@@ -17,6 +17,9 @@
     <pattern id="cyberGrid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
     </pattern>
+    <clipPath id="railClip">
+      <rect x="200" y="190" width="500" height="14"/>
+    </clipPath>
     <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
@@ -119,7 +122,7 @@
 
   <!-- Bottom Animated Scan Rail -->
   <rect x="200" y="196" width="500" height="2" rx="1" fill="#1e293b"/>
-  <g clip-path="inset(0 0 0 0)">
+  <g clip-path="url(#railClip)">
     <rect x="330" y="196" width="240" height="2" rx="1" fill="url(#neonLine)" class="scan"/>
   </g>
 </svg>
