@@ -90,6 +90,8 @@ I'm **Shantanu**, a systems and security engineer based in **India**. I build lo
 ### GitHub Activity
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/Destroyer-official/Destroyer-official/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <br><br>
   <img src="https://streak-stats.demolab.com/?user=Destroyer-official&theme=dark&hide_border=true&background=0d1117&ring=00FF00&fire=00FF00&currStreakLabel=00FF00" alt="GitHub Streak" />
   <br><br>
   <a href="mailto:destroyerofficialsmain@gmail.com"><img src="https://img.shields.io/badge/Email-destroyerofficialsmain%40gmail.com-00FF00?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0d1117" alt="Email" /></a>
