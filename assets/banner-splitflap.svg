@@ -229,15 +229,15 @@
       @keyframes l7 { 0%,21.5%{fill:#00f0ff} 22.9%,43.5%{fill:#ff2a5f} 44.9%,70.4%{fill:#00ff9d} 71.8%,93.8%{fill:#ffb703} 95.2%,100%{fill:#00f0ff} }
       @keyframes l8 { 0%,22.0%{fill:#00f0ff} 23.4%,43.0%{fill:#ff2a5f} 44.4%,71.2%{fill:#00ff9d} 72.6%,93.0%{fill:#ffb703} 94.4%,100%{fill:#00f0ff} }
 
-      .ca0{animation:a0 64s linear infinite both} .cb0{animation:b0 64s linear infinite both} .cg0{animation:g0 64s linear infinite both} .cl0{animation:l0 64s linear infinite both}
-      .ca1{animation:a1 64s linear infinite both} .cb1{animation:b1 64s linear infinite both} .cg1{animation:g1 64s linear infinite both} .cl1{animation:l1 64s linear infinite both}
-      .ca2{animation:a2 64s linear infinite both} .cb2{animation:b2 64s linear infinite both} .cg2{animation:g2 64s linear infinite both} .cl2{animation:l2 64s linear infinite both}
-      .ca3{animation:a3 64s linear infinite both} .cb3{animation:b3 64s linear infinite both} .cg3{animation:g3 64s linear infinite both} .cl3{animation:l3 64s linear infinite both}
-      .ca4{animation:a4 64s linear infinite both} .cb4{animation:b4 64s linear infinite both} .cg4{animation:g4 64s linear infinite both} .cl4{animation:l4 64s linear infinite both}
-      .ca5{animation:a5 64s linear infinite both} .cb5{animation:b5 64s linear infinite both} .cg5{animation:g5 64s linear infinite both} .cl5{animation:l5 64s linear infinite both}
-      .ca6{animation:a6 64s linear infinite both} .cb6{animation:b6 64s linear infinite both} .cg6{animation:g6 64s linear infinite both} .cl6{animation:l6 64s linear infinite both}
-      .ca7{animation:a7 64s linear infinite both} .cb7{animation:b7 64s linear infinite both} .cg7{animation:g7 64s linear infinite both} .cl7{animation:l7 64s linear infinite both}
-      .ca8{animation:a8 64s linear infinite both} .cb8{animation:b8 64s linear infinite both} .cg8{animation:g8 64s linear infinite both} .cl8{animation:l8 64s linear infinite both}
+      .ca0{animation:a0 28s linear infinite both} .cb0{animation:b0 28s linear infinite both} .cg0{animation:g0 28s linear infinite both} .cl0{animation:l0 28s linear infinite both}
+      .ca1{animation:a1 28s linear infinite both} .cb1{animation:b1 28s linear infinite both} .cg1{animation:g1 28s linear infinite both} .cl1{animation:l1 28s linear infinite both}
+      .ca2{animation:a2 28s linear infinite both} .cb2{animation:b2 28s linear infinite both} .cg2{animation:g2 28s linear infinite both} .cl2{animation:l2 28s linear infinite both}
+      .ca3{animation:a3 28s linear infinite both} .cb3{animation:b3 28s linear infinite both} .cg3{animation:g3 28s linear infinite both} .cl3{animation:l3 28s linear infinite both}
+      .ca4{animation:a4 28s linear infinite both} .cb4{animation:b4 28s linear infinite both} .cg4{animation:g4 28s linear infinite both} .cl4{animation:l4 28s linear infinite both}
+      .ca5{animation:a5 28s linear infinite both} .cb5{animation:b5 28s linear infinite both} .cg5{animation:g5 28s linear infinite both} .cl5{animation:l5 28s linear infinite both}
+      .ca6{animation:a6 28s linear infinite both} .cb6{animation:b6 28s linear infinite both} .cg6{animation:g6 28s linear infinite both} .cl6{animation:l6 28s linear infinite both}
+      .ca7{animation:a7 28s linear infinite both} .cb7{animation:b7 28s linear infinite both} .cg7{animation:g7 28s linear infinite both} .cl7{animation:l7 28s linear infinite both}
+      .ca8{animation:a8 28s linear infinite both} .cb8{animation:b8 28s linear infinite both} .cg8{animation:g8 28s linear infinite both} .cl8{animation:l8 28s linear infinite both}
 
       /* 4-Act Ambient Aura &amp; Status Pill Sync (64s) */
       @keyframes act1 { 0%,18%{opacity:1} 23%,93%{opacity:0} 97%,100%{opacity:1} }
@@ -254,15 +254,15 @@
         49%,67.5%{opacity:0} 68.5%,72.5%{opacity:1} 73.5%,92.5%{opacity:0} 93.5%,97%{opacity:1} 98%,100%{opacity:0}
       }
 
-      .a-mode1{animation:act1 64s ease-in-out infinite}
-      .a-mode2{animation:act2 64s ease-in-out infinite}
-      .a-mode3{animation:act3 64s ease-in-out infinite}
-      .a-mode4{animation:act4 64s ease-in-out infinite}
-      .p-1{fill:#00f0ff;animation:pill1 64s linear infinite}
-      .p-2{fill:#ff2a5f;animation:pill2 64s linear infinite}
-      .p-3{fill:#00ff9d;animation:pill3 64s linear infinite}
-      .p-4{fill:#ffb703;animation:pill4 64s linear infinite}
-      .p-tx{fill:#e2e8f0;animation:pillTx 64s linear infinite}
+      .a-mode1{animation:act1 28s ease-in-out infinite}
+      .a-mode2{animation:act2 28s ease-in-out infinite}
+      .a-mode3{animation:act3 28s ease-in-out infinite}
+      .a-mode4{animation:act4 28s ease-in-out infinite}
+      .p-1{fill:#00f0ff;animation:pill1 28s linear infinite}
+      .p-2{fill:#ff2a5f;animation:pill2 28s linear infinite}
+      .p-3{fill:#00ff9d;animation:pill3 28s linear infinite}
+      .p-4{fill:#ffb703;animation:pill4 28s linear infinite}
+      .p-tx{fill:#e2e8f0;animation:pillTx 28s linear infinite}
 
       /* ====== 4-STATE CROSSFADE KEYFRAMES (Reused on 47s, 53s, 59s Coprime Clocks) ====== */
       @keyframes slot1 { 0%,22.5%{opacity:1} 25%,97.5%{opacity:0} 100%{opacity:1} }
@@ -270,23 +270,23 @@
       @keyframes slot3 { 0%,47.5%{opacity:0} 50%,72.5%{opacity:1} 75%,100%{opacity:0} }
       @keyframes slot4 { 0%,72.5%{opacity:0} 75%,97.5%{opacity:1} 100%{opacity:0} }
 
-      /* Left Panel: 47s Independent Security &amp; Network Repos */
-      .lfeed-1{animation:slot1 47s ease-in-out infinite}
-      .lfeed-2{animation:slot2 47s ease-in-out infinite}
-      .lfeed-3{animation:slot3 47s ease-in-out infinite}
-      .lfeed-4{animation:slot4 47s ease-in-out infinite}
+      /* Left Panel: 79s Independent Security &amp; Verification Repos */
+      .lfeed-1{animation:slot1 79s ease-in-out infinite}
+      .lfeed-2{animation:slot2 79s ease-in-out infinite}
+      .lfeed-3{animation:slot3 79s ease-in-out infinite}
+      .lfeed-4{animation:slot4 79s ease-in-out infinite}
 
-      /* Right Panel: 59s Independent AI, Systems &amp; Protocol Repos */
-      .rfeed-1{animation:slot1 59s ease-in-out infinite}
-      .rfeed-2{animation:slot2 59s ease-in-out infinite}
-      .rfeed-3{animation:slot3 59s ease-in-out infinite}
-      .rfeed-4{animation:slot4 59s ease-in-out infinite}
+      /* Right Panel: 97s Independent Systems &amp; Runtime Repos */
+      .rfeed-1{animation:slot1 97s ease-in-out infinite}
+      .rfeed-2{animation:slot2 97s ease-in-out infinite}
+      .rfeed-3{animation:slot3 97s ease-in-out infinite}
+      .rfeed-4{animation:slot4 97s ease-in-out infinite}
 
-      /* Bottom Roster Ticker: 53s Independent Full Repo Catalog */
-      .sfeed-1{animation:slot1 53s ease-in-out infinite}
-      .sfeed-2{animation:slot2 53s ease-in-out infinite}
-      .sfeed-3{animation:slot3 53s ease-in-out infinite}
-      .sfeed-4{animation:slot4 53s ease-in-out infinite}
+      /* Bottom Roster Ticker: 83s Independent Full Repo Catalog */
+      .sfeed-1{animation:slot1 83s ease-in-out infinite}
+      .sfeed-2{animation:slot2 83s ease-in-out infinite}
+      .sfeed-3{animation:slot3 83s ease-in-out infinite}
+      .sfeed-4{animation:slot4 83s ease-in-out infinite}
 
       /* ====== MODULE INTERNAL MICRO-ANIMATIONS ====== */
       @keyframes scroll154 { 0%{transform:translateX(0)} 100%{transform:translateX(-154px)} }
@@ -462,11 +462,11 @@
         <text x="39" y="257" class="hud-dim">REPO 03/04 // CRYPTO</text>
       </g>
       <g class="lfeed-4">
-        <text x="39" y="188" class="repo-head" fill="#ffb703">&gt; wordlist-generator</text>
-        <text x="39" y="206" class="hud-log">ROLE: SEC TESTING</text>
-        <text x="39" y="223" class="hud-log">MODE: KEYSPACE GEN</text>
-        <text x="39" y="240" class="hud-log" fill="#00ff9d">STATE: ENGINE_ARMED</text>
-        <text x="39" y="257" class="hud-dim">REPO 04/04 // OFFSEC</text>
+        <text x="39" y="188" class="repo-head" fill="#ffb703">&gt; race-proof</text>
+        <text x="39" y="206" class="hud-log">ROLE: FORMAL VERIFY</text>
+        <text x="39" y="223" class="hud-log">MODE: TLA+ / HTTP</text>
+        <text x="39" y="240" class="hud-log" fill="#00ff9d">STATE: 0_RACES_OK</text>
+        <text x="39" y="257" class="hud-dim">REPO 04/04 // VERIFY</text>
       </g>
     </g>
 
@@ -565,18 +565,18 @@
         <text x="1021" y="257" class="hud-dim">REPO 02/04 // AI_DATA</text>
       </g>
       <g class="rfeed-3">
-        <text x="1021" y="188" class="repo-head" fill="#ff2a5f">&gt; OBDTP</text>
-        <text x="1021" y="206" class="hud-log">ROLE: TRUST PROTOCOL</text>
-        <text x="1021" y="223" class="hud-log">CHAIN: BASE SYBIL</text>
-        <text x="1021" y="240" class="hud-log" fill="#00ff9d">STATE: DUAL_LAYER</text>
-        <text x="1021" y="257" class="hud-dim">REPO 03/04 // WEB3</text>
+        <text x="1021" y="188" class="repo-head" fill="#ff2a5f">&gt; NexusExplorer</text>
+        <text x="1021" y="206" class="hud-log">ROLE: WIN11 WORKSTN</text>
+        <text x="1021" y="223" class="hud-log">CORE: RUST / TAURI</text>
+        <text x="1021" y="240" class="hud-log" fill="#00ff9d">STATE: 292_TESTS_OK</text>
+        <text x="1021" y="257" class="hud-dim">REPO 03/04 // RUST</text>
       </g>
       <g class="rfeed-4">
-        <text x="1021" y="188" class="repo-head" fill="#ffb703">&gt; polybot</text>
-        <text x="1021" y="206" class="hud-log">ROLE: TRADING AGENT</text>
-        <text x="1021" y="223" class="hud-log">INTV: 15M POLYMARKET</text>
-        <text x="1021" y="240" class="hud-log" fill="#00ff9d">STATE: BOT_ONLINE</text>
-        <text x="1021" y="257" class="hud-dim">REPO 04/04 // AUTO</text>
+        <text x="1021" y="188" class="repo-head" fill="#ffb703">&gt; nano-android</text>
+        <text x="1021" y="206" class="hud-log">ROLE: APK RUNTIME</text>
+        <text x="1021" y="223" class="hud-log">CORE: GO MCP / JAVA</text>
+        <text x="1021" y="240" class="hud-log" fill="#00ff9d">STATE: ZERO_EMU_OK</text>
+        <text x="1021" y="257" class="hud-dim">REPO 04/04 // MOBILE</text>
       </g>
     </g>
 
@@ -763,10 +763,10 @@
     <g>
       <line x1="210" y1="266" x2="990" y2="266" stroke="#1e293b" stroke-width="1" />
       <line x1="210" y1="266" x2="990" y2="266" stroke="#00ff9d" stroke-width="1.6" class="pkt-bus" filter="url(#glow-soft)" />
-      <text x="600" y="294" class="sig-text sfeed-1">NETSTRESS  •  DESTROYER-ST2027  •  DESTROYER_P2P  •  CORTEX-WORKSTATION</text>
-      <text x="600" y="294" class="sig-text sfeed-2">AEGIS  •  OBDTP  •  POLYBOT  •  NEXUSEXPLORER  •  PRISM-V</text>
-      <text x="600" y="294" class="sig-text sfeed-3">FAST_SHARE  •  PAPERSCREEN  •  NANO-ANDROID  •  DESTROYER-BROWSER</text>
-      <text x="600" y="294" class="sig-text sfeed-4">WORDLIST-GENERATOR  •  RACE-PROOF  •  SOLAR-SYSTEM  •  DESTROYER-DOS</text>
+      <text x="600" y="294" class="sig-text sfeed-1">CORTEX-WORKSTATION  •  DESTROYER-ST2027  •  NEXUSEXPLORER  •  RACE-PROOF</text>
+      <text x="600" y="294" class="sig-text sfeed-2">AEGIS  •  NANO-ANDROID  •  PRISM-V  •  ASTRION  •  DESTROYER_P2P</text>
+      <text x="600" y="294" class="sig-text sfeed-3">FAST_SHARE  •  PAPERSCREEN  •  NETSTRESS  •  NETWORK-INFORMATION-TOOLKIT</text>
+      <text x="600" y="294" class="sig-text sfeed-4">RUST  •  PYTHON  •  C++20  •  GO  •  TYPESCRIPT  •  TLA+  •  POST-QUANTUM</text>
     </g>
 
     
