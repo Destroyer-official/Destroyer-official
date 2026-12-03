@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/Destroyer-official/Destroyer-official/main/assets/banner.svg" alt="Destroyer" width="100%" />
   <br><br>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00FF00&background=00000000&center=true&vCenter=true&width=600&lines=Shantanu+%E2%80%A2+Systems+%26+Security+Engineer;Python+%7C+Rust+%7C+C%2B%2B20+%7C+Go+%7C+TypeScript;Systems+Forensics+%E2%80%A2+Post-Quantum+Crypto+%E2%80%A2+Verification;Building+Cortex-Workstation%2C+Destroyer-ST2027+%26+NexusExplorer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00FF00&center=true&vCenter=true&width=620&lines=Shantanu+%E2%80%A2+Systems+%26+Security+Engineer;Python+%7C+Rust+%7C+C%2B%2B20+%7C+Go+%7C+TypeScript;Systems+Forensics+%E2%80%A2+Post-Quantum+Crypto+%E2%80%A2+Verification;Building+Cortex-Workstation%2C+Destroyer-ST2027+%26+NexusExplorer" alt="Typing SVG" />
 </div>
 
 <br>
@@ -81,26 +81,16 @@ I'm **Shantanu**, a systems and security engineer based in **India**. I build lo
 
 ### Tech Stack
 
-**Systems & Low-Level**  
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++20" />
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-
-**App, Mobile & Web**  
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Tauri_v2-24C8D8?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
-<img src="https://img.shields.io/badge/Qt_%2F_PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt" />
-
-**Platforms & Tooling**  
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=rust,cpp,go,py,ts,kotlin,tauri,qt,linux,windows,githubactions,docker&perline=6&theme=dark" alt="Tech Stack" />
+</div>
 
 ---
 
+### GitHub Activity
+
 <div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Destroyer-official&theme=dark&hide_border=true&background=0d1117&ring=00FF00&fire=00FF00&currStreakLabel=00FF00" alt="GitHub Streak" />
+  <br><br>
   <a href="mailto:destroyerofficialsmain@gmail.com"><img src="https://img.shields.io/badge/Email-destroyerofficialsmain%40gmail.com-00FF00?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0d1117" alt="Email" /></a>
 </div>
