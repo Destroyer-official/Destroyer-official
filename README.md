@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Destroyer-official/Destroyer-official/main/assets/banner.svg" alt="Destroyer" width="100%" />
+</div>
+
+<br>
+
 # Hi, I'm Shantanu 👋
 
 **Systems & Security Engineer · India**
