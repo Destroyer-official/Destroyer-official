@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Destroyer-official/Destroyer-official/main/assets/banner-v2.svg" alt="Shantanu - Systems & Security Engineer" width="100%" />
+  <img src="https://raw.githubusercontent.com/Destroyer-official/Destroyer-official/main/assets/banner-v2.svg?v=3" alt="Shantanu / Destroyer - Systems & Security Engineer" width="100%" />
   <br><br>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00FF00&center=true&vCenter=true&width=620&lines=Shantanu+%E2%80%A2+Systems+%26+Security+Engineer;Python+%7C+Rust+%7C+C%2B%2B20+%7C+Go+%7C+TypeScript;Systems+Forensics+%E2%80%A2+Post-Quantum+Crypto+%E2%80%A2+Verification;Building+Cortex-Workstation%2C+Destroyer-ST2027+%26+NexusExplorer" alt="Typing SVG" />
 </div>

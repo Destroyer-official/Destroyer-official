@@ -1,98 +1,125 @@
-<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="50%" stop-color="#0b1324"/>
-      <stop offset="100%" stop-color="#0d1117"/>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0d1522"/>
+      <stop offset="100%" stop-color="#090d16"/>
     </linearGradient>
-    <linearGradient id="accentGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="neonLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00FF00" stop-opacity="0"/>
       <stop offset="50%" stop-color="#00FF00" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#00FF00" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.65" stroke-opacity="0.45"/>
+    <linearGradient id="cyanNeon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00FF00"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="cyberGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
     </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
     <style>
-      .title {
-        font-family: 'Fira Code', 'Cascadia Code', Consolas, monospace;
-        font-weight: 800;
-        letter-spacing: 8px;
+      .mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      .display { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-weight: 800; letter-spacing: 10px; }
+      .bg-code { font-family: 'Fira Code', Consolas, monospace; font-size: 10px; fill: #22c55e; opacity: 0.12; }
+
+      /* Smooth sci-fi flip switch: SHANTANU <-> DESTROYER over 7s cycle */
+      @keyframes flipA {
+        0%, 38%   { opacity: 1; transform: scaleY(1) skewX(0deg); }
+        43%       { opacity: 0; transform: scaleY(0.05) skewX(18deg); }
+        45%, 88%  { opacity: 0; transform: scaleY(0.05) skewX(-18deg); }
+        93%       { opacity: 1; transform: scaleY(1.06) skewX(-6deg); }
+        96%, 100% { opacity: 1; transform: scaleY(1) skewX(0deg); }
       }
-      .sub {
-        font-family: 'Fira Code', 'Cascadia Code', Consolas, monospace;
-        font-weight: 500;
-        letter-spacing: 2.5px;
+      @keyframes flipB {
+        0%, 40%   { opacity: 0; transform: scaleY(0.05) skewX(-18deg); }
+        46%       { opacity: 1; transform: scaleY(1.06) skewX(6deg); }
+        49%, 86%  { opacity: 1; transform: scaleY(1) skewX(0deg); }
+        91%, 100% { opacity: 0; transform: scaleY(0.05) skewX(18deg); }
       }
-      .tag {
-        font-family: 'Fira Code', Consolas, monospace;
-        font-size: 11px;
-        fill: #64748b;
+      @keyframes subA {
+        0%, 40%   { opacity: 0.95; }
+        44%, 90%  { opacity: 0; }
+        94%, 100% { opacity: 0.95; }
+      }
+      @keyframes subB {
+        0%, 42%   { opacity: 0; }
+        47%, 88%  { opacity: 0.95; }
+        92%, 100% { opacity: 0; }
       }
       @keyframes pulse {
         0%, 100% { opacity: 1; }
-        50% { opacity: 0.3; }
+        50%      { opacity: 0.3; }
       }
-      @keyframes scan {
-        0% { transform: translateX(-450px); }
-        100% { transform: translateX(450px); }
+      @keyframes scanBar {
+        0%   { transform: translateX(-320px); opacity: 0.2; }
+        50%  { opacity: 1; }
+        100% { transform: translateX(320px); opacity: 0.2; }
       }
-      @keyframes flipA {
-        0%, 42% { opacity: 1; transform: translateY(0px) scaleY(1); }
-        47%, 95% { opacity: 0; transform: translateY(-8px) scaleY(0.15); }
-        100% { opacity: 1; transform: translateY(0px) scaleY(1); }
+      @keyframes packetMove {
+        0%   { stroke-dashoffset: 240; }
+        100% { stroke-dashoffset: 0; }
       }
-      @keyframes flipB {
-        0%, 45% { opacity: 0; transform: translateY(8px) scaleY(0.15); }
-        50%, 92% { opacity: 1; transform: translateY(0px) scaleY(1); }
-        97%, 100% { opacity: 0; transform: translateY(-8px) scaleY(0.15); }
-      }
-      .dot { animation: pulse 2s ease-in-out infinite; }
-      .scanline { animation: scan 3.8s linear infinite; }
-      .nameA {
+
+      .word-a, .word-b {
         transform-box: fill-box;
         transform-origin: center;
-        animation: flipA 6s ease-in-out infinite;
       }
-      .nameB {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: flipB 6s ease-in-out infinite;
-      }
+      .word-a { animation: flipA 7s ease-in-out infinite; }
+      .word-b { animation: flipB 7s ease-in-out infinite; }
+      .sub-a  { animation: subA 7s ease-in-out infinite; }
+      .sub-b  { animation: subB 7s ease-in-out infinite; }
+      .dot    { animation: pulse 1.8s ease-in-out infinite; }
+      .scan   { animation: scanBar 3.5s ease-in-out infinite alternate; }
+      .trace  { stroke-dasharray: 18 14; animation: packetMove 4s linear infinite; }
     </style>
   </defs>
 
-  <!-- Background & Grid -->
-  <rect width="900" height="220" rx="12" fill="url(#bgGrad)"/>
-  <rect width="900" height="220" rx="12" fill="url(#grid)"/>
-  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="11.5" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Base Frame -->
+  <rect width="900" height="240" rx="14" fill="url(#bgGrad)"/>
+  <rect width="900" height="240" rx="14" fill="url(#cyberGrid)"/>
+  <rect x="1" y="1" width="898" height="238" rx="13" stroke="#1e293b" stroke-width="1.5"/>
 
-  <!-- HUD Corner Brackets -->
-  <path d="M 18 38 L 18 18 L 38 18" stroke="#00FF00" stroke-width="1.5" stroke-opacity="0.55" fill="none"/>
-  <path d="M 882 38 L 882 18 L 862 18" stroke="#00FF00" stroke-width="1.5" stroke-opacity="0.55" fill="none"/>
-  <path d="M 18 182 L 18 202 L 38 202" stroke="#00FF00" stroke-width="1.5" stroke-opacity="0.55" fill="none"/>
-  <path d="M 882 182 L 882 202 L 862 202" stroke="#00FF00" stroke-width="1.5" stroke-opacity="0.55" fill="none"/>
+  <!-- Subtle Project Telemetry Watermarks -->
+  <text x="36" y="64" class="bg-code">ML-KEM-1024 // FIPS-203 // X25519</text>
+  <text x="640" y="64" class="bg-code">TLA+ // BLAKE3 // ReFS-CoW // IoRing</text>
+  <text x="36" y="206" class="bg-code">0x7F [CORTEX::NTFS_USN] VERIFIED</text>
+  <text x="635" y="206" class="bg-code">PKT_ENGINE::RUST // NANO_SDK::GO</text>
 
-  <!-- Top Terminal Bar -->
-  <circle cx="42" cy="26" r="4.5" fill="#ef4444" opacity="0.85"/>
-  <circle cx="58" cy="26" r="4.5" fill="#eab308" opacity="0.85"/>
-  <circle cx="74" cy="26" r="4.5" fill="#22c55e" opacity="0.85"/>
-  <text x="450" y="30" text-anchor="middle" class="tag">shantanu@destroyer-official ~ systems &amp; security</text>
+  <!-- Corner HUD Brackets -->
+  <path d="M18 40 V18 H40" stroke="#00FF00" stroke-width="2" stroke-opacity="0.7"/>
+  <path d="M882 40 V18 H860" stroke="#00FF00" stroke-width="2" stroke-opacity="0.7"/>
+  <path d="M18 200 V222 H40" stroke="#00FF00" stroke-width="2" stroke-opacity="0.7"/>
+  <path d="M882 200 V222 H860" stroke="#00FF00" stroke-width="2" stroke-opacity="0.7"/>
 
-  <!-- Status Pill -->
-  <circle cx="805" cy="26" r="4" fill="#00FF00" class="dot"/>
-  <text x="816" y="30" class="tag" fill="#22c55e">ONLINE</text>
+  <!-- Top HUD Status Bar -->
+  <circle cx="48" cy="30" r="4" fill="#00FF00" class="dot"/>
+  <text x="60" y="34" class="mono" font-size="11" fill="#94a3b8">ID_SWITCH // ACTIVE</text>
+  <text x="852" y="34" text-anchor="end" class="mono" font-size="11" fill="#64748b">NODE: INDIA [SYS::SEC]</text>
 
-  <!-- Flipping Main Title: SHANTANU <-> DESTROYER -->
-  <text x="450" y="114" text-anchor="middle" font-size="52" fill="#f8fafc" class="title nameA">SHANTANU</text>
-  <text x="450" y="114" text-anchor="middle" font-size="52" fill="#00FF00" class="title nameB">DESTROYER</text>
+  <!-- Side Signal Traces -->
+  <path d="M 65 120 H 150 L 166 104 H 190" stroke="#00FF00" stroke-width="1.2" stroke-opacity="0.35" class="trace"/>
+  <path d="M 835 120 H 750 L 734 136 H 710" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.35" class="trace"/>
 
-  <!-- Subtitle -->
-  <text x="450" y="150" text-anchor="middle" font-size="13.5" fill="#94a3b8" class="sub">SYSTEMS &amp; SECURITY ENGINEER  •  INDIA</text>
+  <!-- Center Flip-Switch Identity -->
+  <g filter="url(#glow)">
+    <text x="450" y="130" text-anchor="middle" font-size="56" fill="#f8fafc" class="display word-a">SHANTANU</text>
+    <text x="450" y="130" text-anchor="middle" font-size="54" fill="url(#cyanNeon)" class="display word-b">DESTROYER</text>
+  </g>
 
-  <!-- Animated Accent Line -->
-  <rect x="150" y="178" width="600" height="2" rx="1" fill="#1e293b"/>
+  <!-- Synced Role Subtitles -->
+  <text x="450" y="168" text-anchor="middle" font-size="13" fill="#94a3b8" letter-spacing="3" class="mono sub-a">SYSTEMS &amp; SECURITY ENGINEER</text>
+  <text x="450" y="168" text-anchor="middle" font-size="13" fill="#00FF00" letter-spacing="3" class="mono sub-b">CRYPTOGRAPHY • FORENSICS • VERIFICATION</text>
+
+  <!-- Bottom Animated Scan Rail -->
+  <rect x="200" y="196" width="500" height="2" rx="1" fill="#1e293b"/>
   <g clip-path="inset(0 0 0 0)">
-    <rect x="300" y="178" width="300" height="2" rx="1" fill="url(#accentGrad)" class="scanline"/>
+    <rect x="330" y="196" width="240" height="2" rx="1" fill="url(#neonLine)" class="scan"/>
   </g>
 </svg>
