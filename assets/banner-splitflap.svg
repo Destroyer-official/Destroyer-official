@@ -1,779 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 260" width="100%" height="100%">
   <defs>
-    
-    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#04070d" />
-      <stop offset="50%" stop-color="#070c15" />
-      <stop offset="100%" stop-color="#04060c" />
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="50%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#060911"/>
     </linearGradient>
-
-    
-    <linearGradient id="frame-metal" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#334155" />
-      <stop offset="50%" stop-color="#1e293b" />
-      <stop offset="100%" stop-color="#0f172a" />
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1e293b"/>
     </linearGradient>
-
-    
-    <linearGradient id="housing-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#141e2e" />
-      <stop offset="14%" stop-color="#090e17" />
-      <stop offset="86%" stop-color="#060a11" />
-      <stop offset="100%" stop-color="#101827" />
+    <linearGradient id="railGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00ff9d" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
     </linearGradient>
-
-    <linearGradient id="housing-bevel" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#475569" stop-opacity="0.85" />
-      <stop offset="45%" stop-color="#1e293b" stop-opacity="0.6" />
-      <stop offset="100%" stop-color="#020617" stop-opacity="0.95" />
+    <linearGradient id="titleBGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff9d"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
     </linearGradient>
-
-    
-    <linearGradient id="flap-top" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#172234" />
-      <stop offset="100%" stop-color="#0b111d" />
-    </linearGradient>
-
-    <linearGradient id="flap-bot" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#060a12" />
-      <stop offset="100%" stop-color="#101928" />
-    </linearGradient>
-
-    
-    <linearGradient id="flag-saffron" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffa94d" />
-      <stop offset="55%" stop-color="#ff9933" />
-      <stop offset="100%" stop-color="#e8790c" />
-    </linearGradient>
-
-    <linearGradient id="flag-green" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#19a319" />
-      <stop offset="55%" stop-color="#138808" />
-      <stop offset="100%" stop-color="#0c6604" />
-    </linearGradient>
-
-    
-    <radialGradient id="aura-cyan" cx="50%" cy="50%" r="54%">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.16" />
-      <stop offset="58%" stop-color="#00f0ff" stop-opacity="0.03" />
-      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0" />
+    <radialGradient id="ambient" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.12"/>
+      <stop offset="60%" stop-color="#00ff9d" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-
-    <radialGradient id="aura-crimson" cx="50%" cy="50%" r="54%">
-      <stop offset="0%" stop-color="#ff2a5f" stop-opacity="0.18" />
-      <stop offset="58%" stop-color="#ff2a5f" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#ff2a5f" stop-opacity="0" />
-    </radialGradient>
-
-    <radialGradient id="aura-emerald" cx="50%" cy="50%" r="54%">
-      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0.15" />
-      <stop offset="58%" stop-color="#00ff9d" stop-opacity="0.03" />
-      <stop offset="100%" stop-color="#00ff9d" stop-opacity="0" />
-    </radialGradient>
-
-    <radialGradient id="aura-amber" cx="50%" cy="50%" r="54%">
-      <stop offset="0%" stop-color="#ffb703" stop-opacity="0.16" />
-      <stop offset="58%" stop-color="#ffb703" stop-opacity="0.03" />
-      <stop offset="100%" stop-color="#ffb703" stop-opacity="0" />
-    </radialGradient>
-
-    
-    <linearGradient id="scan-beam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#00ff9d" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0" />
-    </linearGradient>
-
-    
-    <pattern id="tech-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.5" stroke-opacity="0.35" />
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.35"/>
     </pattern>
-
-    <pattern id="crt-lines" width="4" height="4" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-width="1" stroke-opacity="0.22" />
-    </pattern>
-
-    
-    <filter id="glow-soft" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.6" result="blur" />
+    <clipPath id="railClip">
+      <rect x="250" y="206" width="600" height="8"/>
+    </clipPath>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
       <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
+    <style><![CDATA[
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, Consolas, monospace; }
+      .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-weight: 800; font-size: 62px; letter-spacing: 12px; text-anchor: middle; }
+      .sub { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; font-size: 13.5px; font-weight: 600; letter-spacing: 3.5px; text-anchor: middle; }
+      .hud { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 600; letter-spacing: 2px; fill: #64748b; }
 
-    <filter id="glow-hot" x="-35%" y="-35%" width="170%" height="170%">
-      <feGaussianBlur stdDeviation="3.4" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+      @keyframes flipA {
+        0%, 40%   { opacity: 1; transform: scaleY(1) skewX(0deg); }
+        45%       { opacity: 0; transform: scaleY(0.04) skewX(16deg); }
+        47%, 90%  { opacity: 0; transform: scaleY(0.04) skewX(-16deg); }
+        95%       { opacity: 1; transform: scaleY(1.05) skewX(-4deg); }
+        98%, 100% { opacity: 1; transform: scaleY(1) skewX(0deg); }
+      }
+      @keyframes flipB {
+        0%, 42%   { opacity: 0; transform: scaleY(0.04) skewX(-16deg); }
+        48%       { opacity: 1; transform: scaleY(1.05) skewX(4deg); }
+        51%, 88%  { opacity: 1; transform: scaleY(1) skewX(0deg); }
+        93%, 100% { opacity: 0; transform: scaleY(0.04) skewX(16deg); }
+      }
+      @keyframes subA {
+        0%, 42%   { opacity: 0.95; }
+        46%, 91%  { opacity: 0; }
+        95%, 100% { opacity: 0.95; }
+      }
+      @keyframes subB {
+        0%, 44%   { opacity: 0; }
+        49%, 89%  { opacity: 0.95; }
+        93%, 100% { opacity: 0; }
+      }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      @keyframes scan { 0% { transform: translateX(-340px); } 100% { transform: translateX(340px); } }
 
-    
-    <clipPath id="chassis-clip">
-      <path d="M 18 4 L 1182 4 L 1196 18 L 1196 322 L 1182 336 L 18 336 L 4 322 L 4 18 Z" />
-    </clipPath>
-
-    <clipPath id="left-screen-clip">
-      <rect x="32" y="84" width="154" height="68" rx="4" />
-    </clipPath>
-
-    <clipPath id="right-screen-clip">
-      <rect x="1014" y="84" width="154" height="68" rx="4" />
-    </clipPath>
-
-    <clipPath id="in-flag-clip">
-      <rect x="-27" y="-18" width="54" height="36" rx="3" />
-    </clipPath>
+      .word-a, .word-b { transform-box: fill-box; transform-origin: center; }
+      .word-a { animation: flipA 12s ease-in-out infinite; }
+      .word-b { animation: flipB 12s ease-in-out infinite; }
+      .sub-a  { animation: subA 12s ease-in-out infinite; }
+      .sub-b  { animation: subB 12s ease-in-out infinite; }
+      .dot    { animation: pulse 2s ease-in-out infinite; }
+      .rail   { animation: scan 3.8s ease-in-out infinite alternate; }
+    ]]></style>
   </defs>
 
-  <style>
-    
-      .glyph {
-        font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-        font-weight: 800;
-        font-size: 54px;
-        text-anchor: middle;
-      }
-      .hud-title {
-        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-        font-size: 9.5px;
-        font-weight: 700;
-        letter-spacing: 2px;
-        fill: #64748b;
-      }
-      .repo-head {
-        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-        font-size: 9.2px;
-        font-weight: 700;
-        letter-spacing: 0.8px;
-      }
-      .hud-log {
-        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-        font-size: 8.4px;
-        letter-spacing: 0.6px;
-        fill: #94a3b8;
-      }
-      .hud-dim {
-        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-        font-size: 8px;
-        letter-spacing: 1.2px;
-        fill: #475569;
-      }
-      .pill-text {
-        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-        font-size: 10.5px;
-        font-weight: 700;
-        letter-spacing: 2.6px;
-        text-anchor: middle;
-      }
-      .sig-text {
-        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-        font-size: 9.8px;
-        font-weight: 600;
-        letter-spacing: 2.4px;
-        fill: #64748b;
-        text-anchor: middle;
-      }
+  <!-- Clean Dark Frame -->
+  <rect width="1100" height="260" rx="14" fill="url(#bg)"/>
+  <rect width="1100" height="260" rx="14" fill="url(#grid)"/>
+  <rect width="1100" height="260" rx="14" fill="url(#ambient)"/>
+  <rect x="1" y="1" width="1098" height="258" rx="13" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
 
-      /* =========================================================================
-         64-SECOND 4-ACT MULTI-DIRECTIONAL SPLIT-FLAP ENGINE
-         Flip 1 (18.0-22.0%): Left -&gt; Right   | [IN] SHANTANU (Cyan) -&gt; DESTROYER (Crimson)
-         Flip 2 (43.0-47.0%): Right -&gt; Left   | DESTROYER (Crimson) -&gt; [IN] SHANTANU (Emerald)
-         Flip 3 (68.0-71.2%): Center -&gt; Out   | [IN] SHANTANU (Emerald) -&gt; DESTROYER (Amber)
-         Flip 4 (93.0-96.2%): Outside -&gt; In   | DESTROYER (Amber) -&gt; [IN] SHANTANU (Cyan)
-         ========================================================================= */
+  <!-- Minimal Corner Brackets -->
+  <path d="M 22 44 V 22 H 44" fill="none" stroke="#00ff9d" stroke-width="2" stroke-opacity="0.75"/>
+  <path d="M 1078 44 V 22 H 1056" fill="none" stroke="#00ff9d" stroke-width="2" stroke-opacity="0.75"/>
+  <path d="M 22 216 V 238 H 44" fill="none" stroke="#00f0ff" stroke-width="2" stroke-opacity="0.75"/>
+  <path d="M 1078 216 V 238 H 1056" fill="none" stroke="#00f0ff" stroke-width="2" stroke-opacity="0.75"/>
 
-      /* --- [IN] + SHANTANU Layer (Acts 1 &amp; 3) --- */
-      @keyframes a0 { 0%,18.0%{opacity:1;transform:scaleY(1)} 18.4%{opacity:0;transform:scaleY(0)} 48.0%{opacity:0;transform:scaleY(0)} 48.4%,71.2%{opacity:1;transform:scaleY(1)} 71.6%{opacity:0;transform:scaleY(0)} 94.0%{opacity:0;transform:scaleY(0)} 94.4%,100%{opacity:1;transform:scaleY(1)} }
-      @keyframes a1 { 0%,18.5%{opacity:1;transform:scaleY(1);fill:#e0f7ff} 18.9%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 47.5%{opacity:0;transform:scaleY(0);fill:#d1fae5} 47.9%,70.4%{opacity:1;transform:scaleY(1);fill:#d1fae5} 70.8%{opacity:0;transform:scaleY(0);fill:#d1fae5} 94.8%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 95.2%,100%{opacity:1;transform:scaleY(1);fill:#e0f7ff} }
-      @keyframes a2 { 0%,19.0%{opacity:1;transform:scaleY(1);fill:#e0f7ff} 19.4%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 47.0%{opacity:0;transform:scaleY(0);fill:#d1fae5} 47.4%,69.6%{opacity:1;transform:scaleY(1);fill:#d1fae5} 70.0%{opacity:0;transform:scaleY(0);fill:#d1fae5} 95.6%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 96.0%,100%{opacity:1;transform:scaleY(1);fill:#e0f7ff} }
-      @keyframes a3 { 0%,19.5%{opacity:1;transform:scaleY(1);fill:#e0f7ff} 19.9%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 46.5%{opacity:0;transform:scaleY(0);fill:#d1fae5} 46.9%,68.8%{opacity:1;transform:scaleY(1);fill:#d1fae5} 69.2%{opacity:0;transform:scaleY(0);fill:#d1fae5} 96.4%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 96.8%,100%{opacity:1;transform:scaleY(1);fill:#e0f7ff} }
-      @keyframes a4 { 0%,20.0%{opacity:1;transform:scaleY(1);fill:#e0f7ff} 20.4%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 46.0%{opacity:0;transform:scaleY(0);fill:#d1fae5} 46.4%,68.0%{opacity:1;transform:scaleY(1);fill:#d1fae5} 68.4%{opacity:0;transform:scaleY(0);fill:#d1fae5} 97.2%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 97.6%,100%{opacity:1;transform:scaleY(1);fill:#e0f7ff} }
-      @keyframes a5 { 0%,20.5%{opacity:1;transform:scaleY(1);fill:#e0f7ff} 20.9%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 45.5%{opacity:0;transform:scaleY(0);fill:#d1fae5} 45.9%,68.8%{opacity:1;transform:scaleY(1);fill:#d1fae5} 69.2%{opacity:0;transform:scaleY(0);fill:#d1fae5} 96.4%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 96.8%,100%{opacity:1;transform:scaleY(1);fill:#e0f7ff} }
-      @keyframes a6 { 0%,21.0%{opacity:1;transform:scaleY(1);fill:#e0f7ff} 21.4%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 45.0%{opacity:0;transform:scaleY(0);fill:#d1fae5} 45.4%,69.6%{opacity:1;transform:scaleY(1);fill:#d1fae5} 70.0%{opacity:0;transform:scaleY(0);fill:#d1fae5} 95.6%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 96.0%,100%{opacity:1;transform:scaleY(1);fill:#e0f7ff} }
-      @keyframes a7 { 0%,21.5%{opacity:1;transform:scaleY(1);fill:#e0f7ff} 21.9%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 44.5%{opacity:0;transform:scaleY(0);fill:#d1fae5} 44.9%,70.4%{opacity:1;transform:scaleY(1);fill:#d1fae5} 70.8%{opacity:0;transform:scaleY(0);fill:#d1fae5} 94.8%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 95.2%,100%{opacity:1;transform:scaleY(1);fill:#e0f7ff} }
-      @keyframes a8 { 0%,22.0%{opacity:1;transform:scaleY(1);fill:#e0f7ff} 22.4%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 44.0%{opacity:0;transform:scaleY(0);fill:#d1fae5} 44.4%,71.2%{opacity:1;transform:scaleY(1);fill:#d1fae5} 71.6%{opacity:0;transform:scaleY(0);fill:#d1fae5} 94.0%{opacity:0;transform:scaleY(0);fill:#e0f7ff} 94.4%,100%{opacity:1;transform:scaleY(1);fill:#e0f7ff} }
+  <!-- Top HUD Bar -->
+  <circle cx="58" cy="34" r="4" fill="#00ff9d" class="dot"/>
+  <text x="72" y="38" class="hud">DESTROYER-OFFICIAL // ACTIVE</text>
+  <text x="1042" y="38" text-anchor="end" class="hud">INDIA</text>
 
-      /* --- DESTROYER Layer (Acts 2 &amp; 4) --- */
-      @keyframes b0 { 0%,19.0%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 19.4%,47.0%{opacity:1;transform:scaleY(1);fill:#ffe4eb} 47.4%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 72.2%{opacity:0;transform:scaleY(0);fill:#fef3c7} 72.6%,93.0%{opacity:1;transform:scaleY(1);fill:#fef3c7} 93.4%,100%{opacity:0;transform:scaleY(0);fill:#fef3c7} }
-      @keyframes b1 { 0%,19.5%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 19.9%,46.5%{opacity:1;transform:scaleY(1);fill:#ffe4eb} 46.9%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 71.4%{opacity:0;transform:scaleY(0);fill:#fef3c7} 71.8%,93.8%{opacity:1;transform:scaleY(1);fill:#fef3c7} 94.2%,100%{opacity:0;transform:scaleY(0);fill:#fef3c7} }
-      @keyframes b2 { 0%,20.0%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 20.4%,46.0%{opacity:1;transform:scaleY(1);fill:#ffe4eb} 46.4%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 70.6%{opacity:0;transform:scaleY(0);fill:#fef3c7} 71.0%,94.6%{opacity:1;transform:scaleY(1);fill:#fef3c7} 95.0%,100%{opacity:0;transform:scaleY(0);fill:#fef3c7} }
-      @keyframes b3 { 0%,20.5%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 20.9%,45.5%{opacity:1;transform:scaleY(1);fill:#ffe4eb} 45.9%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 69.8%{opacity:0;transform:scaleY(0);fill:#fef3c7} 70.2%,95.4%{opacity:1;transform:scaleY(1);fill:#fef3c7} 95.8%,100%{opacity:0;transform:scaleY(0);fill:#fef3c7} }
-      @keyframes b4 { 0%,21.0%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 21.4%,45.0%{opacity:1;transform:scaleY(1);fill:#ffe4eb} 45.4%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 69.0%{opacity:0;transform:scaleY(0);fill:#fef3c7} 69.4%,96.2%{opacity:1;transform:scaleY(1);fill:#fef3c7} 96.6%,100%{opacity:0;transform:scaleY(0);fill:#fef3c7} }
-      @keyframes b5 { 0%,21.5%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 21.9%,44.5%{opacity:1;transform:scaleY(1);fill:#ffe4eb} 44.9%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 69.8%{opacity:0;transform:scaleY(0);fill:#fef3c7} 70.2%,95.4%{opacity:1;transform:scaleY(1);fill:#fef3c7} 95.8%,100%{opacity:0;transform:scaleY(0);fill:#fef3c7} }
-      @keyframes b6 { 0%,22.0%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 22.4%,44.0%{opacity:1;transform:scaleY(1);fill:#ffe4eb} 44.4%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 70.6%{opacity:0;transform:scaleY(0);fill:#fef3c7} 71.0%,94.6%{opacity:1;transform:scaleY(1);fill:#fef3c7} 95.0%,100%{opacity:0;transform:scaleY(0);fill:#fef3c7} }
-      @keyframes b7 { 0%,22.5%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 22.9%,43.5%{opacity:1;transform:scaleY(1);fill:#ffe4eb} 43.9%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 71.4%{opacity:0;transform:scaleY(0);fill:#fef3c7} 71.8%,93.8%{opacity:1;transform:scaleY(1);fill:#fef3c7} 94.2%,100%{opacity:0;transform:scaleY(0);fill:#fef3c7} }
-      @keyframes b8 { 0%,23.0%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 23.4%,43.0%{opacity:1;transform:scaleY(1);fill:#ffe4eb} 43.4%{opacity:0;transform:scaleY(0);fill:#ffe4eb} 72.2%{opacity:0;transform:scaleY(0);fill:#fef3c7} 72.6%,93.0%{opacity:1;transform:scaleY(1);fill:#fef3c7} 93.4%,100%{opacity:0;transform:scaleY(0);fill:#fef3c7} }
-
-      /* --- Intermediate Decryption Glitch Flash --- */
-      @keyframes g0 { 0%,18.39%{opacity:0;transform:scaleY(0)} 18.4%{opacity:1;transform:scaleY(0);fill:#ff2a5f} 18.7%{opacity:1;transform:scaleY(1);fill:#ff2a5f} 19.0%,47.39%{opacity:0;transform:scaleY(0)} 47.4%{opacity:1;transform:scaleY(0);fill:#00ff9d} 47.7%{opacity:1;transform:scaleY(1);fill:#00ff9d} 48.0%,71.59%{opacity:0;transform:scaleY(0)} 71.6%{opacity:1;transform:scaleY(0);fill:#ffb703} 71.9%{opacity:1;transform:scaleY(1);fill:#ffb703} 72.2%,93.39%{opacity:0;transform:scaleY(0)} 93.4%{opacity:1;transform:scaleY(0);fill:#00f0ff} 93.7%{opacity:1;transform:scaleY(1);fill:#00f0ff} 94.0%,100%{opacity:0;transform:scaleY(0)} }
-      @keyframes g1 { 0%,18.89%{opacity:0;transform:scaleY(0)} 18.9%{opacity:1;transform:scaleY(0);fill:#ff2a5f} 19.2%{opacity:1;transform:scaleY(1);fill:#ff2a5f} 19.5%,46.89%{opacity:0;transform:scaleY(0)} 46.9%{opacity:1;transform:scaleY(0);fill:#00ff9d} 47.2%{opacity:1;transform:scaleY(1);fill:#00ff9d} 47.5%,70.79%{opacity:0;transform:scaleY(0)} 70.8%{opacity:1;transform:scaleY(0);fill:#ffb703} 71.1%{opacity:1;transform:scaleY(1);fill:#ffb703} 71.4%,94.19%{opacity:0;transform:scaleY(0)} 94.2%{opacity:1;transform:scaleY(0);fill:#00f0ff} 94.5%{opacity:1;transform:scaleY(1);fill:#00f0ff} 94.8%,100%{opacity:0;transform:scaleY(0)} }
-      @keyframes g2 { 0%,19.39%{opacity:0;transform:scaleY(0)} 19.4%{opacity:1;transform:scaleY(0);fill:#ff2a5f} 19.7%{opacity:1;transform:scaleY(1);fill:#ff2a5f} 20.0%,46.39%{opacity:0;transform:scaleY(0)} 46.4%{opacity:1;transform:scaleY(0);fill:#00ff9d} 46.7%{opacity:1;transform:scaleY(1);fill:#00ff9d} 47.0%,69.99%{opacity:0;transform:scaleY(0)} 70.0%{opacity:1;transform:scaleY(0);fill:#ffb703} 70.3%{opacity:1;transform:scaleY(1);fill:#ffb703} 70.6%,94.99%{opacity:0;transform:scaleY(0)} 95.0%{opacity:1;transform:scaleY(0);fill:#00f0ff} 95.3%{opacity:1;transform:scaleY(1);fill:#00f0ff} 95.6%,100%{opacity:0;transform:scaleY(0)} }
-      @keyframes g3 { 0%,19.89%{opacity:0;transform:scaleY(0)} 19.9%{opacity:1;transform:scaleY(0);fill:#ff2a5f} 20.2%{opacity:1;transform:scaleY(1);fill:#ff2a5f} 20.5%,45.89%{opacity:0;transform:scaleY(0)} 45.9%{opacity:1;transform:scaleY(0);fill:#00ff9d} 46.2%{opacity:1;transform:scaleY(1);fill:#00ff9d} 46.5%,69.19%{opacity:0;transform:scaleY(0)} 69.2%{opacity:1;transform:scaleY(0);fill:#ffb703} 69.5%{opacity:1;transform:scaleY(1);fill:#ffb703} 69.8%,95.79%{opacity:0;transform:scaleY(0)} 95.8%{opacity:1;transform:scaleY(0);fill:#00f0ff} 96.1%{opacity:1;transform:scaleY(1);fill:#00f0ff} 96.4%,100%{opacity:0;transform:scaleY(0)} }
-      @keyframes g4 { 0%,20.39%{opacity:0;transform:scaleY(0)} 20.4%{opacity:1;transform:scaleY(0);fill:#ff2a5f} 20.7%{opacity:1;transform:scaleY(1);fill:#ff2a5f} 21.0%,45.39%{opacity:0;transform:scaleY(0)} 45.4%{opacity:1;transform:scaleY(0);fill:#00ff9d} 45.7%{opacity:1;transform:scaleY(1);fill:#00ff9d} 46.0%,68.39%{opacity:0;transform:scaleY(0)} 68.4%{opacity:1;transform:scaleY(0);fill:#ffb703} 68.7%{opacity:1;transform:scaleY(1);fill:#ffb703} 69.0%,96.59%{opacity:0;transform:scaleY(0)} 96.6%{opacity:1;transform:scaleY(0);fill:#00f0ff} 96.9%{opacity:1;transform:scaleY(1);fill:#00f0ff} 97.2%,100%{opacity:0;transform:scaleY(0)} }
-      @keyframes g5 { 0%,20.89%{opacity:0;transform:scaleY(0)} 20.9%{opacity:1;transform:scaleY(0);fill:#ff2a5f} 21.2%{opacity:1;transform:scaleY(1);fill:#ff2a5f} 21.5%,44.89%{opacity:0;transform:scaleY(0)} 44.9%{opacity:1;transform:scaleY(0);fill:#00ff9d} 45.2%{opacity:1;transform:scaleY(1);fill:#00ff9d} 45.5%,69.19%{opacity:0;transform:scaleY(0)} 69.2%{opacity:1;transform:scaleY(0);fill:#ffb703} 69.5%{opacity:1;transform:scaleY(1);fill:#ffb703} 69.8%,95.79%{opacity:0;transform:scaleY(0)} 95.8%{opacity:1;transform:scaleY(0);fill:#00f0ff} 96.1%{opacity:1;transform:scaleY(1);fill:#00f0ff} 96.4%,100%{opacity:0;transform:scaleY(0)} }
-      @keyframes g6 { 0%,21.39%{opacity:0;transform:scaleY(0)} 21.4%{opacity:1;transform:scaleY(0);fill:#ff2a5f} 21.7%{opacity:1;transform:scaleY(1);fill:#ff2a5f} 22.0%,44.39%{opacity:0;transform:scaleY(0)} 44.4%{opacity:1;transform:scaleY(0);fill:#00ff9d} 44.7%{opacity:1;transform:scaleY(1);fill:#00ff9d} 45.0%,69.99%{opacity:0;transform:scaleY(0)} 70.0%{opacity:1;transform:scaleY(0);fill:#ffb703} 70.3%{opacity:1;transform:scaleY(1);fill:#ffb703} 70.6%,94.99%{opacity:0;transform:scaleY(0)} 95.0%{opacity:1;transform:scaleY(0);fill:#00f0ff} 95.3%{opacity:1;transform:scaleY(1);fill:#00f0ff} 95.6%,100%{opacity:0;transform:scaleY(0)} }
-      @keyframes g7 { 0%,21.89%{opacity:0;transform:scaleY(0)} 21.9%{opacity:1;transform:scaleY(0);fill:#ff2a5f} 22.2%{opacity:1;transform:scaleY(1);fill:#ff2a5f} 22.5%,43.89%{opacity:0;transform:scaleY(0)} 43.9%{opacity:1;transform:scaleY(0);fill:#00ff9d} 44.2%{opacity:1;transform:scaleY(1);fill:#00ff9d} 44.5%,70.79%{opacity:0;transform:scaleY(0)} 70.8%{opacity:1;transform:scaleY(0);fill:#ffb703} 71.1%{opacity:1;transform:scaleY(1);fill:#ffb703} 71.4%,94.19%{opacity:0;transform:scaleY(0)} 94.2%{opacity:1;transform:scaleY(0);fill:#00f0ff} 94.5%{opacity:1;transform:scaleY(1);fill:#00f0ff} 94.8%,100%{opacity:0;transform:scaleY(0)} }
-      @keyframes g8 { 0%,22.39%{opacity:0;transform:scaleY(0)} 22.4%{opacity:1;transform:scaleY(0);fill:#ff2a5f} 22.7%{opacity:1;transform:scaleY(1);fill:#ff2a5f} 23.0%,43.39%{opacity:0;transform:scaleY(0)} 43.4%{opacity:1;transform:scaleY(0);fill:#00ff9d} 43.7%{opacity:1;transform:scaleY(1);fill:#00ff9d} 44.0%,71.59%{opacity:0;transform:scaleY(0)} 71.6%{opacity:1;transform:scaleY(0);fill:#ffb703} 71.9%{opacity:1;transform:scaleY(1);fill:#ffb703} 72.2%,93.39%{opacity:0;transform:scaleY(0)} 93.4%{opacity:1;transform:scaleY(0);fill:#00f0ff} 93.7%{opacity:1;transform:scaleY(1);fill:#00f0ff} 94.0%,100%{opacity:0;transform:scaleY(0)} }
-
-      /* --- Per-Tile Synchronized LED Color Waves (Slot 0 glows Saffron/India Green) --- */
-      @keyframes l0 { 0%,18.0%{fill:#ff9933} 19.4%,47.0%{fill:#ff2a5f} 48.4%,71.2%{fill:#138808} 72.6%,93.0%{fill:#ffb703} 94.4%,100%{fill:#ff9933} }
-      @keyframes l1 { 0%,18.5%{fill:#00f0ff} 19.9%,46.5%{fill:#ff2a5f} 47.9%,70.4%{fill:#00ff9d} 71.8%,93.8%{fill:#ffb703} 95.2%,100%{fill:#00f0ff} }
-      @keyframes l2 { 0%,19.0%{fill:#00f0ff} 20.4%,46.0%{fill:#ff2a5f} 47.4%,69.6%{fill:#00ff9d} 71.0%,94.6%{fill:#ffb703} 96.0%,100%{fill:#00f0ff} }
-      @keyframes l3 { 0%,19.5%{fill:#00f0ff} 20.9%,45.5%{fill:#ff2a5f} 46.9%,68.8%{fill:#00ff9d} 70.2%,95.4%{fill:#ffb703} 96.8%,100%{fill:#00f0ff} }
-      @keyframes l4 { 0%,20.0%{fill:#00f0ff} 21.4%,45.0%{fill:#ff2a5f} 46.4%,68.0%{fill:#00ff9d} 69.4%,96.2%{fill:#ffb703} 97.6%,100%{fill:#00f0ff} }
-      @keyframes l5 { 0%,20.5%{fill:#00f0ff} 21.9%,44.5%{fill:#ff2a5f} 45.9%,68.8%{fill:#00ff9d} 70.2%,95.4%{fill:#ffb703} 96.8%,100%{fill:#00f0ff} }
-      @keyframes l6 { 0%,21.0%{fill:#00f0ff} 22.4%,44.0%{fill:#ff2a5f} 45.4%,69.6%{fill:#00ff9d} 71.0%,94.6%{fill:#ffb703} 96.0%,100%{fill:#00f0ff} }
-      @keyframes l7 { 0%,21.5%{fill:#00f0ff} 22.9%,43.5%{fill:#ff2a5f} 44.9%,70.4%{fill:#00ff9d} 71.8%,93.8%{fill:#ffb703} 95.2%,100%{fill:#00f0ff} }
-      @keyframes l8 { 0%,22.0%{fill:#00f0ff} 23.4%,43.0%{fill:#ff2a5f} 44.4%,71.2%{fill:#00ff9d} 72.6%,93.0%{fill:#ffb703} 94.4%,100%{fill:#00f0ff} }
-
-      .ca0{animation:a0 28s linear infinite both} .cb0{animation:b0 28s linear infinite both} .cg0{animation:g0 28s linear infinite both} .cl0{animation:l0 28s linear infinite both}
-      .ca1{animation:a1 28s linear infinite both} .cb1{animation:b1 28s linear infinite both} .cg1{animation:g1 28s linear infinite both} .cl1{animation:l1 28s linear infinite both}
-      .ca2{animation:a2 28s linear infinite both} .cb2{animation:b2 28s linear infinite both} .cg2{animation:g2 28s linear infinite both} .cl2{animation:l2 28s linear infinite both}
-      .ca3{animation:a3 28s linear infinite both} .cb3{animation:b3 28s linear infinite both} .cg3{animation:g3 28s linear infinite both} .cl3{animation:l3 28s linear infinite both}
-      .ca4{animation:a4 28s linear infinite both} .cb4{animation:b4 28s linear infinite both} .cg4{animation:g4 28s linear infinite both} .cl4{animation:l4 28s linear infinite both}
-      .ca5{animation:a5 28s linear infinite both} .cb5{animation:b5 28s linear infinite both} .cg5{animation:g5 28s linear infinite both} .cl5{animation:l5 28s linear infinite both}
-      .ca6{animation:a6 28s linear infinite both} .cb6{animation:b6 28s linear infinite both} .cg6{animation:g6 28s linear infinite both} .cl6{animation:l6 28s linear infinite both}
-      .ca7{animation:a7 28s linear infinite both} .cb7{animation:b7 28s linear infinite both} .cg7{animation:g7 28s linear infinite both} .cl7{animation:l7 28s linear infinite both}
-      .ca8{animation:a8 28s linear infinite both} .cb8{animation:b8 28s linear infinite both} .cg8{animation:g8 28s linear infinite both} .cl8{animation:l8 28s linear infinite both}
-
-      /* 4-Act Ambient Aura &amp; Status Pill Sync (64s) */
-      @keyframes act1 { 0%,18%{opacity:1} 23%,93%{opacity:0} 97%,100%{opacity:1} }
-      @keyframes act2 { 0%,18%{opacity:0} 23%,43%{opacity:1} 48%,100%{opacity:0} }
-      @keyframes act3 { 0%,43%{opacity:0} 48%,68%{opacity:1} 72%,100%{opacity:0} }
-      @keyframes act4 { 0%,68%{opacity:0} 72%,93%{opacity:1} 97%,100%{opacity:0} }
-
-      @keyframes pill1 { 0%,17.5%{opacity:1} 18.5%,97%{opacity:0} 98%,100%{opacity:1} }
-      @keyframes pill2 { 0%,23%{opacity:0} 24%,42.5%{opacity:1} 43.5%,100%{opacity:0} }
-      @keyframes pill3 { 0%,48%{opacity:0} 49%,67.5%{opacity:1} 68.5%,100%{opacity:0} }
-      @keyframes pill4 { 0%,72.5%{opacity:0} 73.5%,92.5%{opacity:1} 93.5%,100%{opacity:0} }
-      @keyframes pillTx {
-        0%,17.5%{opacity:0} 18.5%,23%{opacity:1} 24%,42.5%{opacity:0} 43.5%,48%{opacity:1}
-        49%,67.5%{opacity:0} 68.5%,72.5%{opacity:1} 73.5%,92.5%{opacity:0} 93.5%,97%{opacity:1} 98%,100%{opacity:0}
-      }
-
-      .a-mode1{animation:act1 28s ease-in-out infinite}
-      .a-mode2{animation:act2 28s ease-in-out infinite}
-      .a-mode3{animation:act3 28s ease-in-out infinite}
-      .a-mode4{animation:act4 28s ease-in-out infinite}
-      .p-1{fill:#00f0ff;animation:pill1 28s linear infinite}
-      .p-2{fill:#ff2a5f;animation:pill2 28s linear infinite}
-      .p-3{fill:#00ff9d;animation:pill3 28s linear infinite}
-      .p-4{fill:#ffb703;animation:pill4 28s linear infinite}
-      .p-tx{fill:#e2e8f0;animation:pillTx 28s linear infinite}
-
-      /* ====== 4-STATE CROSSFADE KEYFRAMES (Reused on 47s, 53s, 59s Coprime Clocks) ====== */
-      @keyframes slot1 { 0%,22.5%{opacity:1} 25%,97.5%{opacity:0} 100%{opacity:1} }
-      @keyframes slot2 { 0%,22.5%{opacity:0} 25%,47.5%{opacity:1} 50%,100%{opacity:0} }
-      @keyframes slot3 { 0%,47.5%{opacity:0} 50%,72.5%{opacity:1} 75%,100%{opacity:0} }
-      @keyframes slot4 { 0%,72.5%{opacity:0} 75%,97.5%{opacity:1} 100%{opacity:0} }
-
-      /* Left Panel: 79s Independent Security &amp; Verification Repos */
-      .lfeed-1{animation:slot1 79s ease-in-out infinite}
-      .lfeed-2{animation:slot2 79s ease-in-out infinite}
-      .lfeed-3{animation:slot3 79s ease-in-out infinite}
-      .lfeed-4{animation:slot4 79s ease-in-out infinite}
-
-      /* Right Panel: 97s Independent Systems &amp; Runtime Repos */
-      .rfeed-1{animation:slot1 97s ease-in-out infinite}
-      .rfeed-2{animation:slot2 97s ease-in-out infinite}
-      .rfeed-3{animation:slot3 97s ease-in-out infinite}
-      .rfeed-4{animation:slot4 97s ease-in-out infinite}
-
-      /* Bottom Roster Ticker: 83s Independent Full Repo Catalog */
-      .sfeed-1{animation:slot1 83s ease-in-out infinite}
-      .sfeed-2{animation:slot2 83s ease-in-out infinite}
-      .sfeed-3{animation:slot3 83s ease-in-out infinite}
-      .sfeed-4{animation:slot4 83s ease-in-out infinite}
-
-      /* ====== MODULE INTERNAL MICRO-ANIMATIONS ====== */
-      @keyframes scroll154 { 0%{transform:translateX(0)} 100%{transform:translateX(-154px)} }
-      @keyframes pktRun { 0%{stroke-dashoffset:760} 100%{stroke-dashoffset:0} }
-      @keyframes pktMesh { 0%{stroke-dashoffset:180} 100%{stroke-dashoffset:0} }
-      @keyframes scanSlide { 0%{transform:translateX(-220px);opacity:0} 10%{opacity:1} 90%{opacity:1} 100%{transform:translateX(1340px);opacity:0} }
-      @keyframes spinCW { 0%{transform:rotate(0deg)} 100%{transform:rotate(360deg)} }
-      @keyframes spinCCW { 0%{transform:rotate(360deg)} 100%{transform:rotate(0deg)} }
-      @keyframes blipA { 0%,45%,100%{opacity:.22} 50%,60%{opacity:1} }
-      @keyframes blipB { 0%,65%,100%{opacity:.18} 72%,82%{opacity:1} }
-
-      @keyframes trafficA { 0%{transform:scaleY(.22)} 19%{transform:scaleY(.92)} 38%{transform:scaleY(.32)} 57%{transform:scaleY(.96)} 76%{transform:scaleY(.18)} 100%{transform:scaleY(.22)} }
-      @keyframes trafficB { 0%{transform:scaleY(.76)} 21%{transform:scaleY(.24)} 43%{transform:scaleY(.88)} 64%{transform:scaleY(.40)} 85%{transform:scaleY(.82)} 100%{transform:scaleY(.76)} }
-      @keyframes barX1 { 0%,100%{transform:scaleX(.38)} 45%{transform:scaleX(.95)} 70%{transform:scaleX(.62)} }
-      @keyframes barX2 { 0%,100%{transform:scaleX(.85)} 35%{transform:scaleX(.30)} 75%{transform:scaleX(.92)} }
-
-      .osc-1   { animation: scroll154 11s linear infinite; }
-      .osc-2   { animation: scroll154 17s linear infinite reverse; }
-      .poly-ln { animation: scroll154 19s linear infinite; }
-      .pkt-top { stroke-dasharray: 48 332; animation: pktRun 13s linear infinite; }
-      .pkt-bot { stroke-dasharray: 36 344; animation: pktRun 19s linear infinite reverse; }
-      .pkt-bus { stroke-dasharray: 28 352; animation: pktRun 31s linear infinite; }
-      .mesh-tx { stroke-dasharray: 10 26; animation: pktMesh 7s linear infinite; }
-      .mesh-rx { stroke-dasharray: 8 28; animation: pktMesh 11s linear infinite reverse; }
-      .scan-bar { animation: scanSlide 41s ease-in-out infinite; }
-
-      .r-out  { animation: spinCW 29s linear infinite; }
-      .r-mid  { animation: spinCCW 19s linear infinite; }
-      .r-in   { animation: spinCW 13s linear infinite; }
-      .bp-1   { animation: blipA 7s ease-in-out infinite; }
-      .bp-2   { animation: blipB 11s ease-in-out infinite; }
-
-      .sp-1{animation:trafficA 5.3s ease-in-out infinite}
-      .sp-2{animation:trafficB 7.1s ease-in-out infinite}
-      .sp-3{animation:trafficA 6.7s ease-in-out infinite reverse}
-      .sp-4{animation:trafficB 8.3s ease-in-out infinite}
-      .bx-1{animation:barX1 9s ease-in-out infinite}
-      .bx-2{animation:barX2 11s ease-in-out infinite}
-      .bx-3{animation:barX1 13s ease-in-out infinite reverse}
-      .bx-4{animation:barX2 7s ease-in-out infinite}
-    
-  </style>
-
-  
-  <g clip-path="url(#chassis-clip)">
-    <rect width="1200" height="340" fill="url(#bg-base)" />
-    <rect width="1200" height="340" fill="url(#tech-grid)" />
-
-    
-    <rect width="1200" height="340" fill="url(#aura-cyan)" class="a-mode1" />
-    <rect width="1200" height="340" fill="url(#aura-crimson)" class="a-mode2" />
-    <rect width="1200" height="340" fill="url(#aura-emerald)" class="a-mode3" />
-    <rect width="1200" height="340" fill="url(#aura-amber)" class="a-mode4" />
-
-    
-    <g fill="none">
-      <line x1="24" y1="22" x2="1176" y2="22" stroke="#1e293b" stroke-width="0.9" />
-      <line x1="24" y1="22" x2="1176" y2="22" stroke="#00f0ff" stroke-width="1.6" class="pkt-top" filter="url(#glow-soft)" />
-
-      <line x1="24" y1="318" x2="1176" y2="318" stroke="#1e293b" stroke-width="0.9" />
-      <line x1="24" y1="318" x2="1176" y2="318" stroke="#ff2a5f" stroke-width="1.6" class="pkt-bot" filter="url(#glow-soft)" />
-    </g>
-
-    
-    <g fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-opacity="0.5">
-      <path d="M 22 44 L 22 22 L 44 22" />
-      <path d="M 1156 22 L 1178 22 L 1178 44" />
-      <path d="M 22 296 L 22 318 L 44 318" />
-      <path d="M 1156 318 L 1178 318 L 1178 296" />
-    </g>
-
-    
-    <circle cx="34" cy="45" r="3" fill="#00ff9d" class="bp-1" filter="url(#glow-soft)" />
-    <text x="45" y="48" class="hud-title">GITHUB // DESTROYER-OFFICIAL</text>
-    <text x="1166" y="48" class="hud-title" text-anchor="end">REGION::IN // REPOS_SYNCED</text>
-
-    
-    <g transform="translate(600, 68)">
-      <path d="M -212 -12 L -198 -20 L 198 -20 L 212 -12 L 198 8 L -198 8 Z" fill="#060b14" stroke="#1e293b" stroke-width="1.2" />
-      <text x="0" y="-2" class="pill-text p-1">[ 01 // SHANTANU :: SYSTEMS &amp; AI ]</text>
-      <text x="0" y="-2" class="pill-text p-2">[ 02 // DESTROYER :: NET &amp; SEC ]</text>
-      <text x="0" y="-2" class="pill-text p-3">[ 03 // SHANTANU :: P2P &amp; CRYPTO ]</text>
-      <text x="0" y="-2" class="pill-text p-4">[ 04 // DESTROYER :: AUTOMATION ]</text>
-      <text x="0" y="-2" class="pill-text p-tx">&gt;&gt; REKEYING CIPHER MATRIX &lt;&lt;</text>
-    </g>
-
-    
-    <g>
-      <path d="M 30 66 L 188 66 L 196 74 L 196 270 L 188 278 L 30 278 L 22 270 L 22 74 Z" fill="#060a12" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2" />
-
-      
-      <rect x="21" y="132" width="2.6" height="80" fill="#00f0ff" class="lfeed-1" />
-      <rect x="21" y="132" width="2.6" height="80" fill="#ff2a5f" class="lfeed-2" />
-      <rect x="21" y="132" width="2.6" height="80" fill="#00ff9d" class="lfeed-3" />
-      <rect x="21" y="132" width="2.6" height="80" fill="#ffb703" class="lfeed-4" />
-
-      <text x="32" y="79" class="hud-dim">SEC_REPOS // LIVE_BAY</text>
-
-      
-      <rect x="32" y="84" width="154" height="68" rx="4" fill="#02050a" stroke="#1e293b" stroke-width="0.9" />
-      <line x1="32" y1="118" x2="186" y2="118" stroke="#0f172a" stroke-width="0.7" />
-      <line x1="109" y1="84" x2="109" y2="152" stroke="#0f172a" stroke-width="0.7" />
-
-      <g clip-path="url(#left-screen-clip)">
-        
-        <g class="lfeed-1" fill="none">
-          <polyline class="osc-1" stroke="#00f0ff" stroke-width="1.3" stroke-opacity="0.9" points="32,118 46,118 52,96 58,138 64,104 70,118 92,118 99,90 106,142 113,102 120,118 148,118 155,98 162,134 169,118 186,118
-                    200,118 206,96 212,138 218,104 224,118 246,118 253,90 260,142 267,102 274,118 302,118 309,98 316,134 323,118 340,118" />
-          <polyline class="osc-2" stroke="#ff2a5f" stroke-width="0.9" stroke-opacity="0.65" points="32,124 62,124 70,104 78,136 86,124 128,124 136,96 144,140 152,116 160,124 186,124
-                    216,124 224,104 232,136 240,124 282,124 290,96 298,140 306,116 314,124 340,124" />
-        </g>
-
-        
-        <g class="lfeed-2" transform="translate(109, 118)">
-          <circle cx="0" cy="0" r="27" fill="none" stroke="#ff2a5f" stroke-width="1.2" stroke-dasharray="16 10 6 12" stroke-opacity="0.7" class="r-out" />
-          <circle cx="0" cy="0" r="19" fill="none" stroke="#ffb703" stroke-width="1" stroke-dasharray="10 8" stroke-opacity="0.65" class="r-mid" />
-          <path d="M 0 -12 L 10 -7.5 L 10 1 C 10 7.5 4.5 10.5 0 13 C -4.5 10.5 -10 7.5 -10 1 L -10 -7.5 Z" fill="#220813" stroke="#ff2a5f" stroke-width="1.4" filter="url(#glow-soft)" />
-          <polyline points="-4,0 -1,3.2 4.5,-3" fill="none" stroke="#00ff9d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-        </g>
-
-        
-        <g class="lfeed-3">
-          <g stroke="#1e293b" stroke-width="1" fill="none">
-            <path d="M 50 102 L 109 95 L 166 106 L 144 138 L 76 136 Z" />
-            <line x1="76" y1="136" x2="109" y2="95" />
-            <line x1="109" y1="95" x2="144" y2="138" />
-          </g>
-          <path d="M 50 102 L 109 95 L 166 106 L 144 138 L 76 136 Z" fill="none" stroke="#00ff9d" stroke-width="1.4" class="mesh-tx" filter="url(#glow-soft)" />
-          <path d="M 76 136 L 109 95 L 144 138" fill="none" stroke="#00f0ff" stroke-width="1.2" class="mesh-rx" />
-          <circle cx="50" cy="102" r="3.2" fill="#00ff9d" class="bp-1" />
-          <circle cx="109" cy="95" r="3.8" fill="#00f0ff" filter="url(#glow-soft)" />
-          <circle cx="166" cy="106" r="3.2" fill="#00ff9d" class="bp-2" />
-          <circle cx="144" cy="138" r="3.2" fill="#00f0ff" class="bp-1" />
-          <circle cx="76" cy="136" r="3.2" fill="#00ff9d" class="bp-2" />
-        </g>
-
-        
-        <g class="lfeed-4">
-          <g transform="translate(44, 145)"><rect x="0" y="-48" width="9" height="48" rx="1.2" fill="#ffb703" opacity="0.82" class="sp-1" /></g>
-          <g transform="translate(61, 145)"><rect x="0" y="-48" width="9" height="48" rx="1.2" fill="#00ff9d" opacity="0.72" class="sp-2" /></g>
-          <g transform="translate(78, 145)"><rect x="0" y="-48" width="9" height="48" rx="1.2" fill="#ffb703" opacity="0.85" class="sp-3" /></g>
-          <g transform="translate(95, 145)"><rect x="0" y="-48" width="9" height="48" rx="1.2" fill="#ff2a5f" opacity="0.78" class="sp-4" /></g>
-          <g transform="translate(112, 145)"><rect x="0" y="-48" width="9" height="48" rx="1.2" fill="#ffb703" opacity="0.82" class="sp-2" /></g>
-          <g transform="translate(129, 145)"><rect x="0" y="-48" width="9" height="48" rx="1.2" fill="#00f0ff" opacity="0.75" class="sp-1" /></g>
-          <g transform="translate(146, 145)"><rect x="0" y="-48" width="9" height="48" rx="1.2" fill="#ffb703" opacity="0.85" class="sp-4" /></g>
-          <g transform="translate(163, 145)"><rect x="0" y="-48" width="9" height="48" rx="1.2" fill="#00ff9d" opacity="0.74" class="sp-3" /></g>
-        </g>
-      </g>
-
-      
-      <text x="32" y="165" class="hud-dim">MODULE // TELEMETRY</text>
-      <rect x="32" y="170" width="154" height="96" rx="4" fill="#02050a" stroke="#1e293b" stroke-width="0.9" />
-
-      <g class="lfeed-1">
-        <text x="39" y="188" class="repo-head" fill="#00f0ff">&gt; NetStress</text>
-        <text x="39" y="206" class="hud-log">ROLE: NET RESILIENCE</text>
-        <text x="39" y="223" class="hud-log">MODE: HIGH-PERF TEST</text>
-        <text x="39" y="240" class="hud-log" fill="#00ff9d">STATE: BENCH_ACTIVE</text>
-        <text x="39" y="257" class="hud-dim">REPO 01/04 // CYBER</text>
-      </g>
-      <g class="lfeed-2">
-        <text x="39" y="188" class="repo-head" fill="#ff2a5f">&gt; Destroyer-ST2027</text>
-        <text x="39" y="206" class="hud-log">ROLE: CNSA 2.0 PIPE</text>
-        <text x="39" y="223" class="hud-log">MODE: DEF HARDENING</text>
-        <text x="39" y="240" class="hud-log" fill="#00ff9d">STATE: PQ_VERIFIED</text>
-        <text x="39" y="257" class="hud-dim">REPO 02/04 // DEFENSE</text>
-      </g>
-      <g class="lfeed-3">
-        <text x="39" y="188" class="repo-head" fill="#00ff9d">&gt; Destroyer_P2P</text>
-        <text x="39" y="206" class="hud-log">ROLE: QUANTUM CHAT</text>
-        <text x="39" y="223" class="hud-log">ALGO: ML-KEM RATCHET</text>
-        <text x="39" y="240" class="hud-log" fill="#00f0ff">STATE: E2E_LOCKED</text>
-        <text x="39" y="257" class="hud-dim">REPO 03/04 // CRYPTO</text>
-      </g>
-      <g class="lfeed-4">
-        <text x="39" y="188" class="repo-head" fill="#ffb703">&gt; race-proof</text>
-        <text x="39" y="206" class="hud-log">ROLE: FORMAL VERIFY</text>
-        <text x="39" y="223" class="hud-log">MODE: TLA+ / HTTP</text>
-        <text x="39" y="240" class="hud-log" fill="#00ff9d">STATE: 0_RACES_OK</text>
-        <text x="39" y="257" class="hud-dim">REPO 04/04 // VERIFY</text>
-      </g>
-    </g>
-
-    
-    <g>
-      <path d="M 1012 66 L 1170 66 L 1178 74 L 1178 270 L 1170 278 L 1012 278 L 1004 270 L 1004 74 Z" fill="#060a12" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2" />
-
-      
-      <rect x="1176.4" y="132" width="2.6" height="80" fill="#00f0ff" class="rfeed-1" />
-      <rect x="1176.4" y="132" width="2.6" height="80" fill="#00ff9d" class="rfeed-2" />
-      <rect x="1176.4" y="132" width="2.6" height="80" fill="#ff2a5f" class="rfeed-3" />
-      <rect x="1176.4" y="132" width="2.6" height="80" fill="#ffb703" class="rfeed-4" />
-
-      <text x="1168" y="79" class="hud-dim" text-anchor="end">SYS_REPOS // LIVE_BAY</text>
-
-      
-      <rect x="1014" y="84" width="154" height="68" rx="4" fill="#02050a" stroke="#1e293b" stroke-width="0.9" />
-      <line x1="1014" y1="118" x2="1168" y2="118" stroke="#0f172a" stroke-width="0.7" />
-      <line x1="1091" y1="84" x2="1091" y2="152" stroke="#0f172a" stroke-width="0.7" />
-
-      <g clip-path="url(#right-screen-clip)">
-        
-        <g class="rfeed-1">
-          <g transform="translate(1050, 118)">
-            <circle cx="0" cy="0" r="22" fill="none" stroke="#1e293b" stroke-width="3" />
-            <circle cx="0" cy="0" r="22" fill="none" stroke="#00f0ff" stroke-width="2.4" stroke-dasharray="56 85" stroke-linecap="round" class="r-in" filter="url(#glow-soft)" />
-            <circle cx="0" cy="0" r="13" fill="#071524" stroke="#00ff9d" stroke-width="0.9" stroke-opacity="0.7" />
-            <text x="0" y="3" font-family="ui-monospace, monospace" font-size="7.5" font-weight="700" fill="#e0f7ff" text-anchor="middle">OPT</text>
-          </g>
-          
-          <rect x="1084" y="96" width="72" height="5" rx="2" fill="#0f172a" />
-          <g transform="translate(1084, 96)"><rect x="0" y="0" width="72" height="5" rx="2" fill="#00f0ff" class="bx-1" /></g>
-          <rect x="1084" y="109" width="72" height="5" rx="2" fill="#0f172a" />
-          <g transform="translate(1084, 109)"><rect x="0" y="0" width="72" height="5" rx="2" fill="#00ff9d" class="bx-2" /></g>
-          <rect x="1084" y="122" width="72" height="5" rx="2" fill="#0f172a" />
-          <g transform="translate(1084, 122)"><rect x="0" y="0" width="72" height="5" rx="2" fill="#38bdf8" class="bx-3" /></g>
-          <rect x="1084" y="135" width="72" height="5" rx="2" fill="#0f172a" />
-          <g transform="translate(1084, 135)"><rect x="0" y="0" width="72" height="5" rx="2" fill="#00ff9d" class="bx-4" /></g>
-        </g>
-
-        
-        <g class="rfeed-2">
-          
-          <line x1="1038" y1="111" x2="1144" y2="111" stroke="#1e293b" stroke-width="1" />
-          <line x1="1038" y1="125" x2="1144" y2="125" stroke="#1e293b" stroke-width="1" />
-          <line x1="1038" y1="111" x2="1144" y2="111" stroke="#00ff9d" stroke-width="1.6" class="mesh-tx" filter="url(#glow-soft)" />
-          <line x1="1038" y1="125" x2="1144" y2="125" stroke="#00f0ff" stroke-width="1.4" class="mesh-rx" />
-          
-          <circle cx="1038" cy="118" r="9" fill="#041914" stroke="#00ff9d" stroke-width="1.2" />
-          <circle cx="1038" cy="118" r="3" fill="#00ff9d" class="bp-1" />
-          
-          <g transform="translate(1091, 118)">
-            <polygon points="0,-19 16.5,-9.5 16.5,9.5 0,19 -16.5,9.5 -16.5,-9.5" fill="#041914" stroke="#00ff9d" stroke-width="1.3" class="r-out" />
-            <circle cx="0" cy="0" r="8" fill="#02050a" stroke="#00f0ff" stroke-width="1.1" />
-            <text x="0" y="2.8" font-family="ui-monospace, monospace" font-size="7" font-weight="700" fill="#00ff9d" text-anchor="middle">ML</text>
-          </g>
-          
-          <circle cx="1144" cy="118" r="9" fill="#041914" stroke="#00f0ff" stroke-width="1.2" />
-          <circle cx="1144" cy="118" r="3" fill="#00f0ff" class="bp-2" />
-        </g>
-
-        
-        <g class="rfeed-3" transform="translate(1091, 118)">
-          <circle cx="0" cy="0" r="27" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="18 10 6 12" stroke-opacity="0.65" class="r-out" />
-          <polygon points="0,-21 18.2,-10.5 18.2,10.5 0,21 -18.2,10.5 -18.2,-10.5" fill="none" stroke="#ff2a5f" stroke-width="1.4" stroke-opacity="0.85" class="r-mid" filter="url(#glow-soft)" />
-          <polygon points="0,-12 10.4,-6 10.4,6 0,12 -10.4,6 -10.4,-6" fill="#200914" stroke="#00f0ff" stroke-width="1.2" class="r-in" />
-          <circle cx="0" cy="0" r="3.4" fill="#00ff9d" class="bp-1" filter="url(#glow-soft)" />
-        </g>
-
-        
-        <g class="rfeed-4" fill="none">
-          <line x1="1014" y1="112" x2="1168" y2="112" stroke="#ffb703" stroke-width="0.8" stroke-dasharray="4 4" stroke-opacity="0.45" />
-          <polyline class="poly-ln" stroke="#ffb703" stroke-width="1.5" filter="url(#glow-soft)" points="1014,124 1028,118 1042,128 1056,110 1072,118 1088,98 1104,108 1120,94 1136,114 1152,106 1168,124
-                    1182,118 1196,128 1210,110 1226,118 1242,98 1258,108 1274,94 1290,114 1306,106 1322,124" />
-          <circle cx="1142" cy="100" r="3" fill="#00ff9d" class="bp-1" filter="url(#glow-soft)" />
-          <text x="1020" y="96" font-family="ui-monospace, monospace" font-size="7.5" fill="#ffb703">15M // AUTO_EXEC</text>
-        </g>
-      </g>
-
-      
-      <text x="1168" y="165" class="hud-dim" text-anchor="end">MODULE // TELEMETRY</text>
-      <rect x="1014" y="170" width="154" height="96" rx="4" fill="#02050a" stroke="#1e293b" stroke-width="0.9" />
-
-      <g class="rfeed-1">
-        <text x="1021" y="188" class="repo-head" fill="#00f0ff">&gt; Cortex-Workstn</text>
-        <text x="1021" y="206" class="hud-log">ROLE: SYS OPTIMIZER</text>
-        <text x="1021" y="223" class="hud-log">MODE: DEEP CLEANER</text>
-        <text x="1021" y="240" class="hud-log" fill="#00ff9d">STATE: PEAK_PERF</text>
-        <text x="1021" y="257" class="hud-dim">REPO 01/04 // SYSTEMS</text>
-      </g>
-      <g class="rfeed-2">
-        <text x="1021" y="188" class="repo-head" fill="#00ff9d">&gt; AEGIS</text>
-        <text x="1021" y="206" class="hud-log">ROLE: ML + FLINK</text>
-        <text x="1021" y="223" class="hud-log">MODE: STREAM PIPE</text>
-        <text x="1021" y="240" class="hud-log" fill="#00f0ff">STATE: JOBS_ACTIVE</text>
-        <text x="1021" y="257" class="hud-dim">REPO 02/04 // AI_DATA</text>
-      </g>
-      <g class="rfeed-3">
-        <text x="1021" y="188" class="repo-head" fill="#ff2a5f">&gt; NexusExplorer</text>
-        <text x="1021" y="206" class="hud-log">ROLE: WIN11 WORKSTN</text>
-        <text x="1021" y="223" class="hud-log">CORE: RUST / TAURI</text>
-        <text x="1021" y="240" class="hud-log" fill="#00ff9d">STATE: 292_TESTS_OK</text>
-        <text x="1021" y="257" class="hud-dim">REPO 03/04 // RUST</text>
-      </g>
-      <g class="rfeed-4">
-        <text x="1021" y="188" class="repo-head" fill="#ffb703">&gt; nano-android</text>
-        <text x="1021" y="206" class="hud-log">ROLE: APK RUNTIME</text>
-        <text x="1021" y="223" class="hud-log">CORE: GO MCP / JAVA</text>
-        <text x="1021" y="240" class="hud-log" fill="#00ff9d">STATE: ZERO_EMU_OK</text>
-        <text x="1021" y="257" class="hud-dim">REPO 04/04 // MOBILE</text>
-      </g>
-    </g>
-
-    
-    <g>
-      <rect x="210" y="102" width="780" height="148" rx="12" fill="#000000" fill-opacity="0.78" />
-      <rect x="210" y="96" width="780" height="148" rx="11" fill="url(#housing-bg)" stroke="url(#housing-bevel)" stroke-width="1.8" />
-      <rect x="219" y="105" width="762" height="130" rx="7" fill="#02050a" stroke="#0f172a" stroke-width="1" />
-
-      <circle cx="216" cy="102" r="1.8" fill="#334155" />
-      <circle cx="984" cy="102" r="1.8" fill="#334155" />
-      <circle cx="216" cy="238" r="1.8" fill="#334155" />
-      <circle cx="984" cy="238" r="1.8" fill="#334155" />
-
-      
-      <g transform="translate(264, 170)">
-        <rect x="-37" y="-56" width="74" height="55.5" rx="6" fill="url(#flap-top)" />
-        <rect x="-37" y="0.5" width="74" height="55.5" rx="6" fill="url(#flap-bot)" />
-        <rect x="-37" y="-56" width="74" height="112" rx="6" fill="none" stroke="#1e293b" stroke-width="1.1" />
-        <rect x="-24" y="-56" width="48" height="2.6" rx="1.3" class="cl0" />
-        <rect x="-24" y="53.4" width="48" height="2.6" rx="1.3" class="cl0" />
-
-        
-        <g class="ca0">
-          <g fill="none" stroke="#64748b" stroke-width="1" stroke-opacity="0.7">
-            <path d="M -30 -15 L -30 -21 L -24 -21" />
-            <path d="M 24 -21 L 30 -21 L 30 -15" />
-            <path d="M -30 15 L -30 21 L -24 21" />
-            <path d="M 24 21 L 30 21 L 30 15" />
-          </g>
-          <g clip-path="url(#in-flag-clip)">
-            <rect x="-27" y="-18" width="54" height="12" fill="url(#flag-saffron)" />
-            <rect x="-27" y="-6" width="54" height="12" fill="#f8fafc" />
-            <rect x="-27" y="6" width="54" height="12" fill="url(#flag-green)" />
-            <g stroke="#000080" fill="none">
-              <circle cx="0" cy="0" r="4.8" stroke-width="0.75" />
-              <path stroke-width="0.35" d="M -4.8 0 L 4.8 0 M 0 -4.8 L 0 4.8 M -4.64 -1.24 L 4.64 1.24 M -4.64 1.24 L 4.64 -1.24 M -4.16 -2.4 L 4.16 2.4 M -4.16 2.4 L 4.16 -2.4 M -3.39 -3.39 L 3.39 3.39 M -3.39 3.39 L 3.39 -3.39 M -2.4 -4.16 L 2.4 4.16 M -2.4 4.16 L 2.4 -4.16 M -1.24 -4.64 L 1.24 4.64 M -1.24 4.64 L 1.24 -4.64" />
-              <circle cx="0" cy="0" r="0.95" fill="#000080" stroke="none" />
-            </g>
-            <polygon points="-27,-18 6,-18 -15,18 -27,18" fill="#ffffff" fill-opacity="0.14" />
-          </g>
-          <rect x="-27" y="-18" width="54" height="36" rx="3" fill="none" stroke="#e2e8f0" stroke-opacity="0.4" stroke-width="0.9" />
-        </g>
-
-        <text x="0" y="20" class="glyph cg0" filter="url(#glow-hot)">X</text>
-        <text x="0" y="20" class="glyph cb0" filter="url(#glow-soft)">D</text>
-        <line x1="-36" y1="0" x2="-28" y2="0" stroke="#000000" stroke-width="2.4" />
-        <line x1="28" y1="0" x2="36" y2="0" stroke="#000000" stroke-width="2.4" />
-        <line x1="-27" y1="0" x2="27" y2="0" stroke="#000000" stroke-opacity="0.32" stroke-width="1" />
-        <rect x="-38" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-        <rect x="34" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-      </g>
-
-      
-      <g transform="translate(348, 170)">
-        <rect x="-37" y="-56" width="74" height="55.5" rx="6" fill="url(#flap-top)" />
-        <rect x="-37" y="0.5" width="74" height="55.5" rx="6" fill="url(#flap-bot)" />
-        <rect x="-37" y="-56" width="74" height="112" rx="6" fill="none" stroke="#1e293b" stroke-width="1.1" />
-        <rect x="-24" y="-56" width="48" height="2.6" rx="1.3" class="cl1" />
-        <rect x="-24" y="53.4" width="48" height="2.6" rx="1.3" class="cl1" />
-        <text x="0" y="20" class="glyph ca1" filter="url(#glow-soft)">S</text>
-        <text x="0" y="20" class="glyph cg1" filter="url(#glow-hot)">7</text>
-        <text x="0" y="20" class="glyph cb1" filter="url(#glow-soft)">E</text>
-        <line x1="-36" y1="0" x2="36" y2="0" stroke="#000000" stroke-width="2.4" />
-        <line x1="-36" y1="1.2" x2="36" y2="1.2" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.8" />
-        <rect x="-38" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-        <rect x="34" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-      </g>
-
-      
-      <g transform="translate(432, 170)">
-        <rect x="-37" y="-56" width="74" height="55.5" rx="6" fill="url(#flap-top)" />
-        <rect x="-37" y="0.5" width="74" height="55.5" rx="6" fill="url(#flap-bot)" />
-        <rect x="-37" y="-56" width="74" height="112" rx="6" fill="none" stroke="#1e293b" stroke-width="1.1" />
-        <rect x="-24" y="-56" width="48" height="2.6" rx="1.3" class="cl2" />
-        <rect x="-24" y="53.4" width="48" height="2.6" rx="1.3" class="cl2" />
-        <text x="0" y="20" class="glyph ca2" filter="url(#glow-soft)">H</text>
-        <text x="0" y="20" class="glyph cg2" filter="url(#glow-hot)">#</text>
-        <text x="0" y="20" class="glyph cb2" filter="url(#glow-soft)">S</text>
-        <line x1="-36" y1="0" x2="36" y2="0" stroke="#000000" stroke-width="2.4" />
-        <line x1="-36" y1="1.2" x2="36" y2="1.2" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.8" />
-        <rect x="-38" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-        <rect x="34" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-      </g>
-
-      
-      <g transform="translate(516, 170)">
-        <rect x="-37" y="-56" width="74" height="55.5" rx="6" fill="url(#flap-top)" />
-        <rect x="-37" y="0.5" width="74" height="55.5" rx="6" fill="url(#flap-bot)" />
-        <rect x="-37" y="-56" width="74" height="112" rx="6" fill="none" stroke="#1e293b" stroke-width="1.1" />
-        <rect x="-24" y="-56" width="48" height="2.6" rx="1.3" class="cl3" />
-        <rect x="-24" y="53.4" width="48" height="2.6" rx="1.3" class="cl3" />
-        <text x="0" y="20" class="glyph ca3" filter="url(#glow-soft)">A</text>
-        <text x="0" y="20" class="glyph cg3" filter="url(#glow-hot)">Ω</text>
-        <text x="0" y="20" class="glyph cb3" filter="url(#glow-soft)">T</text>
-        <line x1="-36" y1="0" x2="36" y2="0" stroke="#000000" stroke-width="2.4" />
-        <line x1="-36" y1="1.2" x2="36" y2="1.2" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.8" />
-        <rect x="-38" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-        <rect x="34" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-      </g>
-
-      
-      <g transform="translate(600, 170)">
-        <rect x="-37" y="-56" width="74" height="55.5" rx="6" fill="url(#flap-top)" />
-        <rect x="-37" y="0.5" width="74" height="55.5" rx="6" fill="url(#flap-bot)" />
-        <rect x="-37" y="-56" width="74" height="112" rx="6" fill="none" stroke="#1e293b" stroke-width="1.1" />
-        <rect x="-24" y="-56" width="48" height="2.6" rx="1.3" class="cl4" />
-        <rect x="-24" y="53.4" width="48" height="2.6" rx="1.3" class="cl4" />
-        <text x="0" y="20" class="glyph ca4" filter="url(#glow-soft)">N</text>
-        <text x="0" y="20" class="glyph cg4" filter="url(#glow-hot)">9</text>
-        <text x="0" y="20" class="glyph cb4" filter="url(#glow-soft)">R</text>
-        <line x1="-36" y1="0" x2="36" y2="0" stroke="#000000" stroke-width="2.4" />
-        <line x1="-36" y1="1.2" x2="36" y2="1.2" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.8" />
-        <rect x="-38" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-        <rect x="34" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-      </g>
-
-      
-      <g transform="translate(684, 170)">
-        <rect x="-37" y="-56" width="74" height="55.5" rx="6" fill="url(#flap-top)" />
-        <rect x="-37" y="0.5" width="74" height="55.5" rx="6" fill="url(#flap-bot)" />
-        <rect x="-37" y="-56" width="74" height="112" rx="6" fill="none" stroke="#1e293b" stroke-width="1.1" />
-        <rect x="-24" y="-56" width="48" height="2.6" rx="1.3" class="cl5" />
-        <rect x="-24" y="53.4" width="48" height="2.6" rx="1.3" class="cl5" />
-        <text x="0" y="20" class="glyph ca5" filter="url(#glow-soft)">T</text>
-        <text x="0" y="20" class="glyph cg5" filter="url(#glow-hot)">0</text>
-        <text x="0" y="20" class="glyph cb5" filter="url(#glow-soft)">O</text>
-        <line x1="-36" y1="0" x2="36" y2="0" stroke="#000000" stroke-width="2.4" />
-        <line x1="-36" y1="1.2" x2="36" y2="1.2" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.8" />
-        <rect x="-38" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-        <rect x="34" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-      </g>
-
-      
-      <g transform="translate(768, 170)">
-        <rect x="-37" y="-56" width="74" height="55.5" rx="6" fill="url(#flap-top)" />
-        <rect x="-37" y="0.5" width="74" height="55.5" rx="6" fill="url(#flap-bot)" />
-        <rect x="-37" y="-56" width="74" height="112" rx="6" fill="none" stroke="#1e293b" stroke-width="1.1" />
-        <rect x="-24" y="-56" width="48" height="2.6" rx="1.3" class="cl6" />
-        <rect x="-24" y="53.4" width="48" height="2.6" rx="1.3" class="cl6" />
-        <text x="0" y="20" class="glyph ca6" filter="url(#glow-soft)">A</text>
-        <text x="0" y="20" class="glyph cg6" filter="url(#glow-hot)">Δ</text>
-        <text x="0" y="20" class="glyph cb6" filter="url(#glow-soft)">Y</text>
-        <line x1="-36" y1="0" x2="36" y2="0" stroke="#000000" stroke-width="2.4" />
-        <line x1="-36" y1="1.2" x2="36" y2="1.2" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.8" />
-        <rect x="-38" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-        <rect x="34" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-      </g>
-
-      
-      <g transform="translate(852, 170)">
-        <rect x="-37" y="-56" width="74" height="55.5" rx="6" fill="url(#flap-top)" />
-        <rect x="-37" y="0.5" width="74" height="55.5" rx="6" fill="url(#flap-bot)" />
-        <rect x="-37" y="-56" width="74" height="112" rx="6" fill="none" stroke="#1e293b" stroke-width="1.1" />
-        <rect x="-24" y="-56" width="48" height="2.6" rx="1.3" class="cl7" />
-        <rect x="-24" y="53.4" width="48" height="2.6" rx="1.3" class="cl7" />
-        <text x="0" y="20" class="glyph ca7" filter="url(#glow-soft)">N</text>
-        <text x="0" y="20" class="glyph cg7" filter="url(#glow-hot)">F</text>
-        <text x="0" y="20" class="glyph cb7" filter="url(#glow-soft)">E</text>
-        <line x1="-36" y1="0" x2="36" y2="0" stroke="#000000" stroke-width="2.4" />
-        <line x1="-36" y1="1.2" x2="36" y2="1.2" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.8" />
-        <rect x="-38" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-        <rect x="34" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-      </g>
-
-      
-      <g transform="translate(936, 170)">
-        <rect x="-37" y="-56" width="74" height="55.5" rx="6" fill="url(#flap-top)" />
-        <rect x="-37" y="0.5" width="74" height="55.5" rx="6" fill="url(#flap-bot)" />
-        <rect x="-37" y="-56" width="74" height="112" rx="6" fill="none" stroke="#1e293b" stroke-width="1.1" />
-        <rect x="-24" y="-56" width="48" height="2.6" rx="1.3" class="cl8" />
-        <rect x="-24" y="53.4" width="48" height="2.6" rx="1.3" class="cl8" />
-        <text x="0" y="20" class="glyph ca8" filter="url(#glow-soft)">U</text>
-        <text x="0" y="20" class="glyph cg8" filter="url(#glow-hot)">K</text>
-        <text x="0" y="20" class="glyph cb8" filter="url(#glow-soft)">R</text>
-        <line x1="-36" y1="0" x2="36" y2="0" stroke="#000000" stroke-width="2.4" />
-        <line x1="-36" y1="1.2" x2="36" y2="1.2" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.8" />
-        <rect x="-38" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-        <rect x="34" y="-6" width="4" height="12" rx="1" fill="#1e293b" stroke="#020617" stroke-width="0.8" />
-      </g>
-    </g>
-
-    
-    <g>
-      <line x1="210" y1="266" x2="990" y2="266" stroke="#1e293b" stroke-width="1" />
-      <line x1="210" y1="266" x2="990" y2="266" stroke="#00ff9d" stroke-width="1.6" class="pkt-bus" filter="url(#glow-soft)" />
-      <text x="600" y="294" class="sig-text sfeed-1">CORTEX-WORKSTATION  •  DESTROYER-ST2027  •  NEXUSEXPLORER  •  RACE-PROOF</text>
-      <text x="600" y="294" class="sig-text sfeed-2">AEGIS  •  NANO-ANDROID  •  PRISM-V  •  ASTRION  •  DESTROYER_P2P</text>
-      <text x="600" y="294" class="sig-text sfeed-3">FAST_SHARE  •  PAPERSCREEN  •  NETSTRESS  •  NETWORK-INFORMATION-TOOLKIT</text>
-      <text x="600" y="294" class="sig-text sfeed-4">RUST  •  PYTHON  •  C++20  •  GO  •  TYPESCRIPT  •  TLA+  •  POST-QUANTUM</text>
-    </g>
-
-    
-    <rect x="0" y="0" width="150" height="340" fill="url(#scan-beam)" class="scan-bar" />
-    <rect width="1200" height="340" fill="url(#crt-lines)" />
+  <!-- Center Flip-Switch Identity -->
+  <g filter="url(#glow)">
+    <text x="550" y="138" fill="#f8fafc" class="title word-a">SHANTANU</text>
+    <text x="550" y="138" fill="url(#titleBGrad)" class="title word-b">DESTROYER</text>
   </g>
 
-  
-  <path d="M 18 4 L 1182 4 L 1196 18 L 1196 322 L 1182 336 L 18 336 L 4 322 L 4 18 Z" fill="none" stroke="url(#frame-metal)" stroke-width="2" />
+  <!-- Synced Subtitles -->
+  <text x="550" y="178" fill="#94a3b8" class="sub sub-a">SYSTEMS &amp; SECURITY ENGINEER</text>
+  <text x="550" y="178" fill="#00ff9d" class="sub sub-b">POST-QUANTUM  •  FORENSICS  •  VERIFICATION</text>
+
+  <!-- Clean Animated Scan Rail -->
+  <rect x="250" y="209" width="600" height="2" rx="1" fill="#1e293b"/>
+  <g clip-path="url(#railClip)">
+    <rect x="410" y="209" width="280" height="2" rx="1" fill="url(#railGrad)" class="rail"/>
+  </g>
 </svg>
