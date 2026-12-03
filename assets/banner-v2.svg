@@ -1,0 +1,53 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00FF00" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF00" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00FF00" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+    <style>
+      .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: 6px; }
+      .sub { font-family: 'Fira Code', 'Cascadia Code', Consolas, monospace; font-weight: 500; letter-spacing: 2.5px; }
+      .tag { font-family: 'Fira Code', Consolas, monospace; font-size: 11px; fill: #64748b; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes scan { 0% { transform: translateX(-450px); } 100% { transform: translateX(450px); } }
+      .dot { animation: pulse 2s ease-in-out infinite; }
+      .scanline { animation: scan 4s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Background & Grid -->
+  <rect width="900" height="220" rx="12" fill="url(#bgGrad)"/>
+  <rect width="900" height="220" rx="12" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="11.5" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Top Terminal Bar -->
+  <circle cx="26" cy="24" r="5" fill="#ef4444" opacity="0.85"/>
+  <circle cx="44" cy="24" r="5" fill="#eab308" opacity="0.85"/>
+  <circle cx="62" cy="24" r="5" fill="#22c55e" opacity="0.85"/>
+  <text x="450" y="28" text-anchor="middle" class="tag">shantanu@destroyer-official ~ systems &amp; security</text>
+
+  <!-- Status Pill -->
+  <circle cx="815" cy="24" r="4" fill="#00FF00" class="dot"/>
+  <text x="826" y="28" class="tag" fill="#22c55e">ACTIVE</text>
+
+  <!-- Main Title -->
+  <text x="450" y="112" text-anchor="middle" font-size="52" fill="#f8fafc" class="title">SHANTANU</text>
+
+  <!-- Subtitle -->
+  <text x="450" y="148" text-anchor="middle" font-size="14" fill="#00FF00" class="sub">SYSTEMS &amp; SECURITY ENGINEER  •  INDIA</text>
+
+  <!-- Animated Accent Line -->
+  <rect x="150" y="176" width="600" height="2" rx="1" fill="#1e293b"/>
+  <g clip-path="inset(0 0 0 0)">
+    <rect x="300" y="176" width="300" height="2" rx="1" fill="url(#accentGrad)" class="scanline"/>
+  </g>
+</svg>
