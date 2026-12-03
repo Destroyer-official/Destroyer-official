@@ -27,12 +27,12 @@
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <style>
+    <style><![CDATA[
       .mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
       .display { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; font-weight: 800; letter-spacing: 10px; }
       .bg-code { font-family: 'Fira Code', Consolas, monospace; font-size: 10px; fill: #22c55e; opacity: 0.12; }
 
-      /* Smooth sci-fi flip switch: SHANTANU <-> DESTROYER over 7s cycle */
+      /* Smooth sci-fi flip switch: SHANTANU / DESTROYER over 7s cycle */
       @keyframes flipA {
         0%, 38%   { opacity: 1; transform: scaleY(1) skewX(0deg); }
         43%       { opacity: 0; transform: scaleY(0.05) skewX(18deg); }
@@ -81,7 +81,7 @@
       .dot    { animation: pulse 1.8s ease-in-out infinite; }
       .scan   { animation: scanBar 3.5s ease-in-out infinite alternate; }
       .trace  { stroke-dasharray: 18 14; animation: packetMove 4s linear infinite; }
-    </style>
+    ]]></style>
   </defs>
 
   <!-- Base Frame -->
