@@ -1,5 +1,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/Destroyer-official/Destroyer-official/main/assets/banner.svg" alt="Destroyer" width="100%" />
+  <br><br>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00FF00&background=00000000&center=true&vCenter=true&width=560&lines=Systems+%26+Security+Engineer;Python+%7C+Rust+%7C+C%2B%2B20+%7C+Go+%7C+TypeScript;Systems+Forensics+%26+Post-Quantum+Cryptography;Building+Cortex-Workstation+%26+Destroyer-ST2027" alt="Typing SVG" />
 </div>
 
 <br>
